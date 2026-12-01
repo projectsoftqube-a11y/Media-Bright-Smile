@@ -49,7 +49,10 @@ const C = {
   warn800: "#6f3f00",
 } as const;
 
-const FONT = "'Plus Jakarta Sans',Arial,Helvetica,sans-serif";
+/* Google Sans, not the website's Plus Jakarta Sans: Gmail removes web fonts (it fell back to Arial) and
+   shows only the two its own pages use, Google Sans and Roboto. Apple Mail and iPhone load Google Sans
+   from the <link>; Outlook gets Segoe UI. Weights used: 400, 500 and 700. */
+const FONT = "'Google Sans','Segoe UI',Roboto,'Helvetica Neue',Helvetica,Arial,sans-serif";
 const font = (weight: number, size: number, line: number) =>
   `font-family:${FONT};font-weight:${weight};font-size:${size}px;line-height:${line}px`;
 
@@ -65,6 +68,9 @@ const esc = (s: string) =>
   s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]!);
 /** Escapes text and keeps the line breaks (old Outlook ignores white-space: pre-wrap). */
 const escLines = (s: string) => esc(s).replace(/\r?\n/g, "<br>");
+
+/** An email address that may wrap after the @ or before a dot, never mid-word. */
+const breakable = (email: string) => esc(email).replace(/@/, "@<wbr>").replace(/\./g, "<wbr>.");
 
 const firstName = (name: string) => name.split(" ")[0];
 /** "New Patient" -> "New patient" for use inside a sentence or badge. */
@@ -100,16 +106,37 @@ function hourRows() {
 
 /** A link styled as a button. Padding on the <a> makes the whole button clickable; old Outlook
     ignores it but still shows the cell colour, so the button stays visible there. */
-function button(href: string, label: string, kind: "solid" | "outline" = "solid") {
-  const solid = kind === "solid";
-  return `<table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr>
-<td bgcolor="${solid ? C.brand600 : C.white}" style="border-radius:10px;${solid ? "" : `border:2px solid ${C.brand600};`}">
-<a href="${esc(href)}" style="display:inline-block;padding:${solid ? "14px 24px" : "12px 22px"};${font(700, 16, 20)};color:${solid ? C.white : C.brand700};text-decoration:none;border-radius:10px">${esc(label)}</a>
+function button(href: string, label: string, kind: "solid" | "outline" | "light" = "solid") {
+  const look = {
+    solid: { bg: C.brand600, text: C.white, border: C.brand600 },
+    outline: { bg: C.white, text: C.brand700, border: C.brand600 },
+    light: { bg: C.white, text: C.brand800, border: C.white },
+  }[kind];
+  return `<table role="presentation" cellpadding="0" cellspacing="0" border="0" style="border-collapse:separate"><tr>
+<td align="center" bgcolor="${look.bg}" style="background:${look.bg};border:2px solid ${look.border};border-radius:10px">
+<a href="${esc(href)}" style="display:inline-block;padding:12px 22px;${font(700, 16, 20)};color:${look.text};text-decoration:none;border-radius:8px">${esc(label)}</a>
 </td></tr></table>`;
 }
 
-const eyebrow = (text: string) =>
-  `<div style="${font(700, 13, 18)};letter-spacing:0.08em;text-transform:uppercase;color:${C.muted}">${esc(text)}</div>`;
+/** Blocks in a row that wrap by themselves when the screen is narrow, with no media query needed.
+    font-size:0 removes the gaps between them (each block sets its own type). Old Outlook does not
+    know inline-block, so it gets a real table row. `max` is each block's width at full size. */
+function inline(blocks: { html: string; max?: number; cls?: string; style?: string }[]) {
+  const cells = blocks.map(
+    (b) =>
+      `<div class="${b.cls ?? ""}" style="display:inline-block;vertical-align:middle;${b.max ? `width:100%;max-width:${b.max}px;` : ""}${b.style ?? ""}">${b.html}</div>`,
+  );
+  return `<div style="font-size:0;line-height:0;text-align:left"><!--[if mso]><table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td valign="middle"><![endif]-->
+${cells.join(`<!--[if mso]></td><td valign="middle" style="padding-left:10px"><![endif]-->\n`)}
+<!--[if mso]></td></tr></table><![endif]--></div>`;
+}
+
+/** Two buttons side by side; full width and stacked on phones. */
+const buttonRow = (...buttons: string[]) =>
+  inline(buttons.map((html) => ({ html, cls: "btn", style: "margin:0 10px 10px 0" })));
+
+const eyebrow = (text: string, color: string = C.muted) =>
+  `<div style="${font(700, 13, 18)};letter-spacing:0.08em;text-transform:uppercase;color:${color}">${esc(text)}</div>`;
 
 const chip = (text: string, tone: "soft" | "solid" = "soft") =>
   `<span style="display:inline-block;padding:6px 12px;border-radius:999px;${font(700, 13, 18)};${
@@ -125,7 +152,7 @@ function header(logoSrc: string, note: string) {
   return row(
     `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
 <td class="stack" valign="middle"><a href="${url()}"><img src="${logoSrc}" width="200" height="68" alt="${esc(site.name)}" style="display:block;width:200px;max-width:100%;height:auto;border:0"></a></td>
-<td class="stack stack-gap" align="right" valign="middle" style="${font(600, 14, 20)};color:${C.muted}">${note}</td>
+<td class="stack stack-gap" align="right" valign="middle" style="${font(500, 14, 20)};color:${C.muted}">${note}</td>
 </tr></table>`,
     "28px 40px 4px",
   );
@@ -146,24 +173,34 @@ function shell({ title, preheader, rows, after }: { title: string; preheader: st
 <meta name="supported-color-schemes" content="light only">
 <title>${esc(title)}</title>
 <!--[if mso]><noscript><xml><o:OfficeDocumentSettings><o:PixelsPerInch>96</o:PixelsPerInch></o:OfficeDocumentSettings></xml></noscript><![endif]-->
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<!--[if mso]><style>*{font-family:'Segoe UI',Arial,sans-serif!important}</style><![endif]-->
+<!--[if !mso]><!--><link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&display=swap" rel="stylesheet"><!--<![endif]-->
 <style>
 :root{color-scheme:light only;supported-color-schemes:light only}
+a[x-apple-data-detectors]{color:inherit!important;text-decoration:none!important}
+</style>
+<style>
 body{margin:0;padding:0;width:100%!important;-webkit-text-size-adjust:100%;-ms-text-size-adjust:100%}
 table{border-collapse:collapse;mso-table-lspace:0pt;mso-table-rspace:0pt}
 img{border:0;outline:none;text-decoration:none;-ms-interpolation-mode:bicubic}
-a[x-apple-data-detectors]{color:inherit!important;text-decoration:none!important}
-@media (max-width:620px){
+@media (max-width:575px){
   .outer{padding:16px 8px!important}
   .px{padding-left:20px!important;padding-right:20px!important}
   .h1{font-size:25px!important;line-height:32px!important}
   .stack{display:block!important;width:100%!important;text-align:left!important}
   .stack-gap{padding-top:12px!important}
-  .btn{display:block!important;width:100%!important;padding:0 0 10px!important}
-  .btns,.btn table{width:100%!important}
+  .btn{display:block!important;width:100%!important;max-width:100%!important;margin:0 0 10px!important}
+  .btn table{width:100%!important}
   .btn a{display:block!important;text-align:center!important}
+  .gap-top{margin:16px 0 0!important}
   .k{display:block!important;width:auto!important;padding:14px 0 2px!important}
   .v{display:block!important;padding:0 0 14px!important;border-top:0!important}
+  .pad{padding-left:20px!important;padding-right:20px!important}
+  .hr{display:block!important;max-width:100%!important;margin:0!important;border-top:1px solid ${C.line}!important}
+  .hr-first{border-top:0!important}
+  .hi{border-left:0!important;padding:11px 0!important}
+  .hd{float:left!important}
+  .ht{margin-top:0!important;text-align:right!important}
 }
 </style>
 </head>
@@ -185,15 +222,17 @@ ${rows}
 </html>`;
 }
 
+/** The address, always linked to directions: Gmail turns a bare address into a blue link of its own,
+    and swallows a word like "us" in front of it ("Visit us 8 N Pennell Rd" became "US 8 N Pennell Rd"). */
+const addressLink = (style: string, separator: string) =>
+  `<a href="${esc(site.address.directions)}" style="${style}"><span style="white-space:nowrap">${esc(site.address.street)}</span>${separator}<span style="white-space:nowrap">${esc(`${site.address.city}, ${site.address.region} ${site.address.zip}`)}</span></a>`;
+
 const practiceLine = () =>
   [
-    `<strong style="color:${C.body}">${esc(site.name)}</strong>`,
-    esc(site.address.street),
-    esc(`${site.address.city}, ${site.address.region} ${site.address.zip}`),
-    `<a href="${site.phone.href}" style="color:${C.muted};text-decoration:underline">${esc(site.phone.display)}</a>`,
-  ]
-    .map((part) => `<span style="white-space:nowrap">${part}</span>`)
-    .join(" &middot; ");
+    `<strong style="color:${C.body};white-space:nowrap">${esc(site.name)}</strong>`,
+    addressLink(`color:${C.muted};text-decoration:none`, ", "),
+    `<a href="${site.phone.href}" style="color:${C.muted};text-decoration:underline;white-space:nowrap">${esc(site.phone.display)}</a>`,
+  ].join(" &middot; ");
 
 /* ---------- 1. To the practice ---------- */
 
@@ -209,8 +248,7 @@ export function officeEmail(r: AppointmentRequest, ctx: EmailContext): EmailCont
     ["Phone", `<a href="${telHref(r.phone)}" style="color:${C.brand700};text-decoration:none">${esc(phone)}</a>`],
     [
       "Email",
-      // a long address may wrap on a phone: after the @ or before a dot, never mid-word
-      `<a href="mailto:${esc(r.email)}" style="color:${C.brand700};text-decoration:none">${esc(r.email).replace(/@/, "@<wbr>").replace(/\./g, "<wbr>.")}</a>`,
+      `<a href="mailto:${esc(r.email)}" style="color:${C.brand700};text-decoration:none">${breakable(r.email)}</a>`,
     ],
     ["Preferred day", esc(r.preferredDay)],
     [
@@ -224,14 +262,14 @@ export function officeEmail(r: AppointmentRequest, ctx: EmailContext): EmailCont
     header(ctx.logoSrc, `Website request<br><span style="color:${C.ink};font-weight:700">${esc(ctx.ref)}</span>`),
     row(
       `${chip(source.label)}
-<h1 class="h1" style="margin:16px 0 8px;${font(800, 28, 36)};letter-spacing:-0.01em;color:${C.ink}">${title}</h1>
+<h1 class="h1" style="margin:16px 0 8px;${font(700, 28, 36)};letter-spacing:-0.01em;color:${C.ink}">${title}</h1>
 <p style="margin:0;${font(400, 16, 26)};color:${C.body}">Received ${esc(when)} (Eastern). Please call the patient back to confirm a day and time.</p>`,
       "20px 40px 0",
     ),
     urgent
       ? row(
           `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-collapse:separate"><tr>
-<td bgcolor="${C.warn50}" style="padding:14px 18px;background:${C.warn50};border:1px solid ${C.warn300};border-radius:12px;${font(600, 16, 24)};color:${C.warn800}">
+<td bgcolor="${C.warn50}" style="padding:14px 18px;background:${C.warn50};border:1px solid ${C.warn300};border-radius:12px;${font(400, 16, 24)};color:${C.warn800}">
 <strong>Emergency visit requested.</strong> The patient may be in pain. Please call back as soon as you can.
 </td></tr></table>`,
           "20px 40px 0",
@@ -239,14 +277,11 @@ export function officeEmail(r: AppointmentRequest, ctx: EmailContext): EmailCont
       : "",
     row(
       `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-collapse:separate"><tr>
-<td bgcolor="${C.pearl}" style="padding:22px 24px;background:${C.pearl};border:1px solid ${C.line};border-radius:14px">
+<td bgcolor="${C.pearl}" class="pad" style="padding:22px 24px 12px;background:${C.pearl};border:1px solid ${C.line};border-radius:14px">
 ${eyebrow("Patient")}
-<div style="margin-top:6px;${font(800, 22, 30)};color:${C.ink}">${esc(r.name)}</div>
+<div style="margin-top:6px;${font(700, 22, 30)};color:${C.ink}">${esc(r.name)}</div>
 <div style="margin-top:10px">${chip(patientKind(r), r.patient === "new" ? "solid" : "soft")}</div>
-<table class="btns" role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin-top:20px"><tr>
-<td class="btn" style="padding-right:10px">${button(telHref(r.phone), `Call ${phone}`)}</td>
-<td class="btn">${button(replyHref, `Email ${firstName(r.name)}`, "outline")}</td>
-</tr></table>
+<div style="margin-top:20px">${buttonRow(button(telHref(r.phone), `Call ${phone}`), button(replyHref, `Email ${firstName(r.name)}`, "outline"))}</div>
 </td></tr></table>`,
     ),
     row(
@@ -254,8 +289,8 @@ ${eyebrow("Patient")}
 ${details
   .map(
     ([k, v], i) =>
-      `<tr><td class="k" width="150" valign="top" style="width:150px;padding:14px 16px 14px 0;${i ? `border-top:1px solid ${C.line};` : ""}${font(600, 14, 24)};color:${C.muted}">${k}</td>
-<td class="v" valign="top" style="padding:14px 0;${i ? `border-top:1px solid ${C.line};` : ""}${font(600, 16, 24)};color:${C.ink}">${v}</td></tr>`,
+      `<tr><td class="k" width="150" valign="top" style="width:150px;padding:14px 16px 14px 0;${i ? `border-top:1px solid ${C.line};` : ""}${font(500, 14, 24)};color:${C.muted}">${k}</td>
+<td class="v" valign="top" style="padding:14px 0;${i ? `border-top:1px solid ${C.line};` : ""}${font(500, 16, 24)};color:${C.ink}">${v}</td></tr>`,
   )
   .join("\n")}
 </table>`,
@@ -272,7 +307,7 @@ ${r.message ? escLines(r.message) : `<span style="color:${C.muted}">No message.<
     row(
       `<div style="border-top:1px solid ${C.line};padding-top:20px">
 <p style="margin:0;${font(400, 14, 22)};color:${C.body}">Reply to this email to write to ${esc(firstName(r.name))} directly. Sent from the appointment form on the <a href="${url(source.path)}" style="color:${C.brand700}">${source.label.toLowerCase()}</a>.</p>
-<p style="margin:10px 0 0;${font(600, 13, 20)};color:${C.muted}">Confidential: this email contains patient information. Keep it within the practice.</p>
+<p style="margin:10px 0 0;${font(500, 13, 20)};color:${C.muted}">Confidential: this email contains patient information. Keep it within the practice.</p>
 </div>`,
       "28px 40px 32px",
     ),
@@ -324,7 +359,7 @@ export function patientEmail(r: AppointmentRequest, ctx: EmailContext): EmailCon
   const step = (n: number, heading: string, body: string, last = false) =>
     `<tr>
 <td width="44" valign="top" style="width:44px;padding:0 0 ${last ? 0 : 18}px">
-<table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td align="center" valign="middle" width="32" height="32" bgcolor="${C.brand600}" style="width:32px;height:32px;border-radius:16px;background:${C.brand600};${font(800, 15, 32)};color:${C.white}">${n}</td></tr></table>
+<table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td align="center" valign="middle" width="32" height="32" bgcolor="${C.brand600}" style="width:32px;height:32px;border-radius:16px;background:${C.brand600};${font(700, 15, 32)};color:${C.white}">${n}</td></tr></table>
 </td>
 <td valign="top" style="padding:4px 0 ${last ? 0 : 18}px">
 <div style="${font(700, 16, 24)};color:${C.ink}">${heading}</div>
@@ -332,7 +367,7 @@ export function patientEmail(r: AppointmentRequest, ctx: EmailContext): EmailCon
 </td></tr>`;
 
   const link = (path: string, label: string) =>
-    `<a href="${url(path)}" style="color:${C.brand700};font-weight:700;text-decoration:underline">${label}</a>`;
+    `<a href="${url(path)}" style="padding:4px 0;color:${C.brand700};font-weight:700;text-decoration:underline">${label}</a>`;
 
   const steps = [
     step(1, "Your request is with our front desk", "We have your details and preferred day."),
@@ -356,37 +391,50 @@ export function patientEmail(r: AppointmentRequest, ctx: EmailContext): EmailCon
         ),
   ].join("\n");
 
-  const hours = hourRows()
-    .map(
-      (h, i) => `<tr>
-<td style="padding:8px 12px 8px 0;${i ? `border-top:1px solid ${C.line};` : ""}${font(600, 15, 22)};color:${C.ink};white-space:nowrap">${h.short}</td>
-<td align="right" style="padding:8px 0;${i ? `border-top:1px solid ${C.line};` : ""}${font(400, 15, 22)};color:${h.time === "Closed" ? C.muted : C.body};white-space:nowrap">${h.time}</td>
-</tr>`,
-    )
-    .join("\n");
+  /* One panel: where we are (dark, with directions), then the week as a strip. */
+  const week = hourRows();
+  const hours = inline(
+    week.map((h, i) => ({
+      max: Math.floor(456 / week.length),
+      cls: `hr${i ? "" : " hr-first"}`,
+      style: "margin:12px 0 0",
+      html: `<div class="hi" style="border-left:3px solid ${h.time === "Closed" ? C.line : C.brand300};padding:0 0 0 14px">
+<div class="hd" style="${font(700, 16, 24)};color:${C.ink}">${h.short}</div>
+<div class="ht" style="margin-top:2px;${font(400, 15, 24)};color:${h.time === "Closed" ? C.muted : C.body}">${h.time}</div></div>`,
+    })),
+  );
 
-  /* Two columns that sit side by side at 600 px and stack on phones, without a media query.
-     font-size:0 on the wrapper removes the gaps between the inline blocks (each block sets its own
-     type), so 246 + 16 + 246 fits the 518 px inside the card. */
-  const column = (inner: string) =>
-    `<div style="display:inline-block;width:100%;max-width:246px;vertical-align:top;margin:0 0 20px">${inner}</div>`;
-  const infoColumns = `<div style="font-size:0;line-height:0">
-<!--[if mso]><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td width="248" valign="top"><![endif]-->
-${column(`${eyebrow("Office hours")}<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:8px">${hours}</table>`)}
-<!--[if mso]></td><td width="16"></td><td width="248" valign="top"><![endif]-->
-<div style="display:inline-block;width:16px;font-size:0;line-height:0">&nbsp;</div>
-${column(`${eyebrow("Visit us")}
-<p style="margin:10px 0 0;${font(400, 15, 24)};color:${C.body}">${esc(site.address.street)}<br>${esc(`${site.address.city}, ${site.address.region} ${site.address.zip}`)}</p>
-<p style="margin:8px 0 0;${font(700, 15, 24)}"><a href="${esc(site.address.directions)}" style="color:${C.brand700};text-decoration:underline">Get directions</a></p>
-<p style="margin:12px 0 0;${font(400, 15, 24)};color:${C.body}"><a href="${site.phone.href}" style="color:${C.ink};font-weight:700;text-decoration:none">${esc(site.phone.display)}</a><br><a href="${site.email.href}" style="color:${C.brand700};text-decoration:none">${esc(site.email.display)}</a></p>`)}
-<!--[if mso]></td></tr></table><![endif]-->
-</div>`;
+  const officePanel = `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-collapse:separate">
+<tr><td class="pad" bgcolor="${C.brand800}" style="padding:24px 28px;background:${C.brand800};border-radius:14px 14px 0 0">
+${inline([
+  {
+    max: 301,
+    cls: "col",
+    html: `${eyebrow("Our office", C.brand100)}
+<div style="margin-top:6px;${font(700, 20, 28)}">${addressLink(`color:${C.white};text-decoration:none`, "<br>")}</div>`,
+  },
+  {
+    max: 160,
+    cls: "btn gap-top",
+    style: "margin:8px 0",
+    html: button(site.address.directions, "Get directions", "light"),
+  },
+])}
+</td></tr>
+<tr><td class="pad" bgcolor="${C.pearl}" style="padding:22px 28px 24px;background:${C.pearl};border:1px solid ${C.line};border-top:0">
+${eyebrow("Office hours")}
+${hours}
+</td></tr>
+<tr><td class="pad" bgcolor="${C.white}" style="padding:16px 28px;background:${C.white};border:1px solid ${C.line};border-top:0;border-radius:0 0 14px 14px;${font(400, 15, 24)};color:${C.body}">
+Questions? Reply here or write to <a href="${site.email.href}" style="display:inline-block;color:${C.brand700};font-weight:700;text-decoration:none">${breakable(site.email.display)}</a>.
+</td></tr>
+</table>`;
 
   const rows = [
     header(ctx.logoSrc, `Appointment request<br><span style="color:${C.ink};font-weight:700">${esc(ctx.ref)}</span>`),
     row(
       `${chip("Request received")}
-<h1 class="h1" style="margin:16px 0 8px;${font(800, 28, 36)};letter-spacing:-0.01em;color:${C.ink}">Thank you, ${esc(name)}. We have your request.</h1>
+<h1 class="h1" style="margin:16px 0 8px;${font(700, 28, 36)};letter-spacing:-0.01em;color:${C.ink}">Thank you, ${esc(name)}.<br>We have your request.</h1>
 <p style="margin:0;${font(400, 17, 28)};color:${C.body}">Our front desk will call you to confirm a day and time for your visit${isNew ? ". We look forward to meeting you" : ""}.</p>`,
       "20px 40px 0",
     ),
@@ -402,13 +450,10 @@ ${column(`${eyebrow("Visit us")}
 </td></tr></table>`,
       "28px 40px 0",
     ),
-    row(infoColumns, "28px 40px 0"),
+    row(officePanel, "28px 40px 0"),
     row(
-      `<table class="btns" role="presentation" cellpadding="0" cellspacing="0" border="0"><tr>
-<td class="btn" style="padding-right:10px">${button(site.phone.href, `Call ${site.phone.display}`)}</td>
-<td class="btn">${button(url(), "Visit our website", "outline")}</td>
-</tr></table>`,
-      "4px 40px 0",
+      buttonRow(button(site.phone.href, `Call ${site.phone.display}`), button(url(), "Visit our website", "outline")),
+      "20px 40px 0",
     ),
     row(
       `<div style="border-top:1px solid ${C.line};padding-top:20px">
