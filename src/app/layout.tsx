@@ -44,6 +44,8 @@ export const metadata: Metadata = {
   },
   twitter: { card: "summary_large_image" },
   alternates: { canonical: "/" },
+  // Google Search Console ownership (HTML tag method); keep while the property is verified
+  verification: { google: "VU7qKbFujCW51BmIbY9qYYL09TaU8jgDAdMQT6l0COc" },
 };
 
 export const viewport: Viewport = {
