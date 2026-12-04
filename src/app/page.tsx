@@ -13,6 +13,7 @@ import { Visit } from "@/components/sections/visit";
 import { Suspense } from "react";
 import type { Metadata } from "next";
 import { doctors, faqs, site } from "@/content/site";
+import { social } from "@/lib/seo";
 
 /* Title and description word for word from the approved Home draft v2. */
 const description =
@@ -21,12 +22,31 @@ export const metadata: Metadata = {
   title: { absolute: "Dentist in Media, PA | Media Brite Smile" },
   description,
   alternates: { canonical: "/" },
-  openGraph: { title: "Dentist in Media, PA | Media Brite Smile", description, url: "/" },
+  ...social("/", "Dentist in Media, PA | Media Brite Smile", description),
 };
 
 const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
+    // every page's WebPage node points here with isPartOf (src/lib/schema.tsx)
+    {
+      "@type": "WebSite",
+      "@id": `${site.url}/#website`,
+      url: site.url,
+      name: site.name,
+      inLanguage: "en-US",
+      publisher: { "@id": `${site.url}/#dentist` },
+    },
+    {
+      "@type": "WebPage",
+      "@id": `${site.url}/#webpage`,
+      url: site.url,
+      name: "Dentist in Media, PA | Media Brite Smile",
+      description,
+      inLanguage: "en-US",
+      isPartOf: { "@id": `${site.url}/#website` },
+      about: { "@id": `${site.url}/#dentist` },
+    },
     {
       "@type": "Dentist",
       "@id": `${site.url}/#dentist`,
@@ -60,7 +80,8 @@ const jsonLd = {
         { "@type": "AdministrativeArea", name: "Delaware County, Pennsylvania" },
         ...["Media", ...site.serviceAreas].map((a) => ({ "@type": "City", name: `${a}, PA` })),
       ],
-      sameAs: [site.social.facebook, site.social.yelp],
+      hasMap: site.social.google,
+      sameAs: [site.social.google, site.social.facebook, site.social.yelp],
       employee: doctors.map((d) => ({
         "@type": "Person",
         name: d.name,

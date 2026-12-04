@@ -23,6 +23,7 @@ import { ImageReveal } from "@/components/motion/image-reveal";
 import { Reveal, RevealGroup, RevealItem } from "@/components/motion/reveal";
 import { Counter } from "@/components/motion/counter";
 import { JsonLd, pageSchema } from "@/lib/schema";
+import { social } from "@/lib/seo";
 
 const title = "About Media Brite Smile | Dentist in Media, PA";
 const description = `Meet the team at Media Brite Smile in Media, PA: several dentists, modern digital technology and ${site.rating.score} stars from ${site.rating.count} Google reviews.`;
@@ -31,6 +32,7 @@ export const metadata: Metadata = {
   title: { absolute: title },
   description,
   alternates: { canonical: "/about-us" },
+  ...social("/about-us", title, description),
 };
 
 const crumbs: Crumb[] = [{ label: "Home", href: "/" }, { label: "About Us" }];

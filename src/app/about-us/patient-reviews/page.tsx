@@ -11,6 +11,7 @@ import { GoogleIcon } from "@/components/ui/icons";
 import { Reveal, RevealGroup, RevealItem } from "@/components/motion/reveal";
 import { JsonLd, pageSchema } from "@/lib/schema";
 import { cn } from "@/lib/utils";
+import { social } from "@/lib/seo";
 
 const title = "Patient Reviews | Media Brite Smile, Media, PA";
 const description = `Media Brite Smile holds ${site.rating.score} stars from ${site.rating.count} Google reviews. Read what patients in Media, PA, say, and leave a review of your own visit.`;
@@ -19,6 +20,7 @@ export const metadata: Metadata = {
   title: { absolute: title },
   description,
   alternates: { canonical: "/about-us/patient-reviews" },
+  ...social("/about-us/patient-reviews", title, description),
 };
 
 const crumbs: Crumb[] = [
@@ -137,9 +139,9 @@ export default function PatientReviewsPage() {
             <Reveal y={20}>
               <div className="mt-6 space-y-4 text-lg leading-relaxed">
                 <p>
-                  You will find them on our Google Business Profile. Anyone treated here can leave a review, and reviews stay
-                  up whether they are flattering or not. That is why this page links out instead of pasting a hand-picked
-                  selection of quotes.
+                  You will find them on our Google Business Profile. Anyone treated here can leave a review, and reviews
+                  stay up whether they are flattering or not. That is why this page links out instead of pasting a
+                  hand-picked selection of quotes.
                 </p>
                 <p>
                   If you are comparing dentists across Delaware County, compare review counts as well as star ratings.

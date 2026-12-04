@@ -119,6 +119,7 @@ export const importedPosts: BlogPost[] = [
   {
     slug: "how-invisalign-works-in-media-2",
     title: "How Invisalign Works in Media",
+    seoTitle: "Invisalign: An Alternative to Metal Braces in Media",
     description: "Invisalign is an effective alternative treatment to metal braces for teeth straightening.",
     date: "2025-12-08",
     category: "Media, PA Dental Care",
@@ -208,6 +209,7 @@ export const importedPosts: BlogPost[] = [
   {
     slug: "how-invisalign-works-in-media-3",
     title: "How Invisalign Works in Media",
+    seoTitle: "What Is Invisalign and How Does It Work?",
     description: "Invisalign is a teeth straightening treatment. To understand how it works, read on.",
     date: "2025-12-08",
     category: "Media, PA Dental Care",
@@ -309,6 +311,7 @@ export const importedPosts: BlogPost[] = [
   {
     slug: "invisalign-treatment-for-crooked-teeth-in-media-2",
     title: "Invisalign Treatment for Crooked Teeth in Media",
+    seoTitle: "Straighten Crooked Teeth Discreetly With Invisalign",
     description:
       "Invisalign is a dental innovation that provides dental patients with a way to straighten teeth discreetly.",
     date: "2025-12-08",
@@ -582,6 +585,7 @@ export const importedPosts: BlogPost[] = [
   {
     slug: "invisalign-in-media-2",
     title: "Invisalign in Media",
+    seoTitle: "Living With Invisalign: What to Expect",
     description:
       "Invisalign refers to a brand name for flexible plastic aligners made of a thermoplastic material used to straighten teeth.",
     date: "2025-12-08",
@@ -1033,6 +1037,7 @@ export const importedPosts: BlogPost[] = [
   {
     slug: "dental-implants-near-me-in-media-2",
     title: "Dental Implants Near Me in Media",
+    seoTitle: "Benefits of Dental Implants for Missing Teeth",
     description:
       "We continue to transform smiles and improve the quality of life for our patients. Dental implants offer a solution to replacing missing teeth.",
     date: "2025-12-08",
@@ -1103,6 +1108,7 @@ export const importedPosts: BlogPost[] = [
   {
     slug: "dental-implants-in-media-2",
     title: "Dental Implants in Media",
+    seoTitle: "Why You Might Need a Dental Implant",
     description: "Dental implants are considered the standard of care for prosthetic replacement of missing teeth.",
     date: "2025-12-08",
     category: "Media, PA Dental Care",
@@ -1292,8 +1298,7 @@ export const importedPosts: BlogPost[] = [
   {
     slug: "dental-implants-associated-costs-in-media-pa",
     title: "Dental Implants – Associated Costs in Media, PA",
-    description:
-      "Many dental professionals today consider dental implants the standard of care for tooth replacement.",
+    description: "Many dental professionals today consider dental implants the standard of care for tooth replacement.",
     date: "2025-12-08",
     category: "Media, PA Dental Care",
     related: [
@@ -1444,6 +1449,7 @@ export const importedPosts: BlogPost[] = [
   {
     slug: "dental-implant-specialist-in-media-2",
     title: "Dental Implant Specialist in Media",
+    seoTitle: "How to Choose a Dental Implant Specialist",
     description: "Choose the right dental implant specialist if you’re planning to get dental implants.",
     date: "2025-12-08",
     category: "Media, PA Dental Care",

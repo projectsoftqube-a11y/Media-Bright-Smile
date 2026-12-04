@@ -27,6 +27,7 @@ import { ImageReveal } from "@/components/motion/image-reveal";
 import { Reveal, RevealGroup, RevealItem } from "@/components/motion/reveal";
 import { JsonLd, pageSchema } from "@/lib/schema";
 import { cn } from "@/lib/utils";
+import { social } from "@/lib/seo";
 
 const title = "Dental Office Tour | Media Brite Smile, Media, PA";
 const description = `See inside the Media Brite Smile dental office at ${site.address.full} before your first visit: the waiting area, treatment rooms and equipment.`;
@@ -35,6 +36,7 @@ export const metadata: Metadata = {
   title: { absolute: title },
   description,
   alternates: { canonical: "/about-us/office-tour" },
+  ...social("/about-us/office-tour", title, description),
 };
 
 const crumbs: Crumb[] = [

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { BlogHub, blogDescription, blogPageCount, blogTitle } from "@/components/blog/blog-hub";
+import { social } from "@/lib/seo";
 
 /** Blog pages 2, 3, ... (page 1 is /blog), the same URL pattern as the old WordPress blog. */
 export const instant = false;
@@ -14,10 +15,12 @@ const parse = (n: string) => (/^\d+$/.test(n) ? Number(n) : NaN);
 export async function generateMetadata({ params }: PageProps<"/blog/page/[n]">): Promise<Metadata> {
   const page = parse((await params).n);
   if (!(page >= 2 && page <= blogPageCount())) return {};
+  const title = blogTitle.replace(" |", `, page ${page} |`);
   return {
-    title: { absolute: `${blogTitle.replace(" |", `, page ${page} |`)}` },
+    title: { absolute: title },
     description: blogDescription,
     alternates: { canonical: `/blog/page/${page}` },
+    ...social(`/blog/page/${page}`, title, blogDescription),
   };
 }
 

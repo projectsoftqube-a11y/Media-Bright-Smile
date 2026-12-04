@@ -11,6 +11,7 @@ import { Steps } from "@/components/page/bits";
 import { ToothWatermark } from "@/components/ui/icons";
 import { Reveal, RevealGroup, RevealItem } from "@/components/motion/reveal";
 import { JsonLd, pageSchema } from "@/lib/schema";
+import { social } from "@/lib/seo";
 
 const title = "Dental Savings Plan in Media, PA | $300 a Year";
 const description =
@@ -20,6 +21,7 @@ export const metadata: Metadata = {
   title: { absolute: title },
   description,
   alternates: { canonical: "/about-us/dental-savings-plan" },
+  ...social("/about-us/dental-savings-plan", title, description),
 };
 
 const crumbs: Crumb[] = [
@@ -305,8 +307,8 @@ export default function SavingsPlanPage() {
                 other practices, and it does not pay out.
               </p>
               <p className="mt-4 max-w-3xl leading-relaxed text-white/70">
-                The preventative items above are covered in full. Fillings, crowns and dentures get the 10% to 15% member
-                discount instead, and the team will tell you which other procedures it applies to.
+                The preventative items above are covered in full. Fillings, crowns and dentures get the 10% to 15%
+                member discount instead, and the team will tell you which other procedures it applies to.
               </p>
             </div>
           </Reveal>

@@ -1,4 +1,3 @@
-import type { Metadata } from "next";
 import { site } from "./site";
 import { compliancePages } from "./pages/compliance";
 import type { DraftItem, DraftPage } from "./pages/types";
@@ -164,7 +163,7 @@ export const termsOfUse: LegalDoc = {
   blurb: "The rules for using this website",
   icon: "file",
   eyebrow: "Using this website",
-  description: `The terms that apply when you use the ${site.name} website.`,
+  description: `The terms for using the ${site.name} website: general dental information, appointment requests, offers and pricing, our content, links and liability.`,
   intro: `Welcome to the ${site.name} website. By using this site you agree to the terms below. If you do not agree, please do not use the site.`,
   updated: UPDATED,
   glance: [
@@ -288,13 +287,3 @@ export const disclaimer = fromDraft(compliancePages["/disclaimer"], {
 });
 
 export const legalDocs = [privacyPolicy, hipaaNotice, webAccessibility, termsOfUse, disclaimer];
-
-/** Title, description and canonical for a policy page; noindex while it still waits for the practice's wording. */
-export function legalMetadata(doc: LegalDoc): Metadata {
-  return {
-    title: doc.metaTitle ? { absolute: doc.metaTitle } : doc.title,
-    description: doc.description,
-    alternates: { canonical: doc.href },
-    ...(doc.pending ? { robots: { index: false, follow: true } } : {}),
-  };
-}

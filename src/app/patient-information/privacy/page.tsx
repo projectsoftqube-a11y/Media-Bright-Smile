@@ -1,4 +1,5 @@
-import { privacyPolicy, legalMetadata } from "@/content/legal";
+import { privacyPolicy } from "@/content/legal";
+import { legalMetadata } from "@/lib/seo";
 import { LegalPage } from "@/components/legal/legal-page";
 
 export const metadata = legalMetadata(privacyPolicy);

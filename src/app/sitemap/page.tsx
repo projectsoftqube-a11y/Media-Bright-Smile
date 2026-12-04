@@ -10,6 +10,7 @@ import {
 } from "@/components/sitemap/sitemap-experience";
 import { CtaBand } from "@/components/page/cta-band";
 import { JsonLd, pageSchema } from "@/lib/schema";
+import { social } from "@/lib/seo";
 
 /** HTML sitemap (sitemap section 10), from the approved draft. */
 const page = utilityPages["/sitemap"];
@@ -18,6 +19,7 @@ export const metadata: Metadata = {
   title: { absolute: page.title },
   description: page.description,
   alternates: { canonical: "/sitemap" },
+  ...social("/sitemap", page.title, page.description),
 };
 
 /* How each sitemap section is presented: chapter, one-line summary and photo. */

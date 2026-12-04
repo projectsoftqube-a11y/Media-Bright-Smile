@@ -9,6 +9,7 @@ import { MobileCta } from "@/components/layout/mobile-cta";
 import { BackToTop } from "@/components/layout/back-to-top";
 import { OfferTab } from "@/components/layout/offer-tab";
 import { site } from "@/content/site";
+import { OG_SIZE, ogImageUrl } from "@/lib/seo";
 import "./globals.css";
 
 const jakarta = Plus_Jakarta_Sans({
@@ -33,12 +34,13 @@ export const metadata: Metadata = {
     "cosmetic dentist",
     "emergency dentist Media PA",
   ],
+  // Fallback for any page without its own: no og:url here (it would point every such page at the
+  // home page). Each page sets its full set with social() from src/lib/seo.ts.
   openGraph: {
     type: "website",
     siteName: site.name,
     locale: "en_US",
-    url: site.url,
-    images: [{ url: "/images/office/office-5.jpg", width: 2200, height: 1466, alt: `${site.name} reception` }],
+    images: [{ url: ogImageUrl("/"), ...OG_SIZE, type: "image/jpeg", alt: site.name }],
   },
   twitter: { card: "summary_large_image" },
   alternates: { canonical: "/" },

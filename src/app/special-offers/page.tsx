@@ -22,6 +22,7 @@ import { LinkTile, Steps } from "@/components/page/bits";
 import { Reveal, RevealGroup, RevealItem } from "@/components/motion/reveal";
 import { JsonLd, pageSchema } from "@/lib/schema";
 import { cn } from "@/lib/utils";
+import { social } from "@/lib/seo";
 
 const title = "Affordable Dentist in Media, PA | $99 New Patient";
 const description =
@@ -31,6 +32,7 @@ export const metadata: Metadata = {
   title: { absolute: title },
   description,
   alternates: { canonical: "/special-offers" },
+  ...social("/special-offers", title, description),
 };
 
 const crumbs: Crumb[] = [{ label: "Home", href: "/" }, { label: "Special Offers" }];

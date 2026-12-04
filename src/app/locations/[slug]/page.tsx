@@ -12,6 +12,7 @@ import { CtaBand } from "@/components/page/cta-band";
 import { Doctors } from "@/components/sections/doctors";
 import { Offers } from "@/components/sections/offers";
 import { JsonLd, pageSchema } from "@/lib/schema";
+import { social } from "@/lib/seo";
 
 /**
  * Town pages. Served at the sitemap URL /dentist-{town}-pa (rewrite in next.config.ts);
@@ -32,7 +33,7 @@ export async function generateMetadata({ params }: PageProps<"/locations/[slug]"
     title: { absolute: town.title },
     description: town.description,
     alternates: { canonical: loc.href },
-    openGraph: { title: town.title, description: town.description, url: loc.href },
+    ...social(loc.href, town.title, town.description),
   };
 }
 

@@ -15,6 +15,7 @@ import { Reveal, RevealGroup, RevealItem } from "@/components/motion/reveal";
 import { CtaBand } from "@/components/page/cta-band";
 import { PostCard } from "@/components/blog/post-card";
 import { JsonLd, pageSchema } from "@/lib/schema";
+import { social } from "@/lib/seo";
 
 /**
  * One blog post, carried over from the practice's existing website.
@@ -31,19 +32,14 @@ export async function generateMetadata({ params }: PageProps<"/blog/[slug]">): P
   const { slug } = await params;
   const post = getPost(slug);
   if (!post) return {};
-  const title = `${post.title} | ${site.name}`;
+  // the site name only when the whole title still fits in Google's ~65-character title
+  const base = post.seoTitle ?? post.title;
+  const title = `${base} | ${site.name}`.length <= 65 ? `${base} | ${site.name}` : base;
   return {
     title: { absolute: title },
     description: post.description,
     alternates: { canonical: `/blog/${post.slug}` },
-    openGraph: {
-      type: "article",
-      title,
-      description: post.description,
-      url: `/blog/${post.slug}`,
-      publishedTime: post.date,
-      images: [{ url: post.image.src, width: post.image.width, height: post.image.height, alt: post.image.alt }],
-    },
+    ...social(`/blog/${post.slug}`, title, post.description, { publishedTime: post.date, section: post.category }),
   };
 }
 
@@ -324,17 +320,19 @@ export default async function BlogPostPage({ params }: PageProps<"/blog/[slug]">
               <div className="rounded-4xl bg-white p-6 ring-1 ring-line sm:p-7">
                 <p className="text-xs font-bold tracking-[0.14em] text-brand-600 uppercase">Related treatments</p>
                 <ul className="mt-3">
-                  {post.related.filter((r) => !isHidden(r.href)).map((r) => (
-                    <li key={r.href}>
-                      <Link
-                        href={r.href}
-                        className="group flex min-h-11 items-center justify-between gap-3 border-b border-line py-2 font-medium text-ink transition-colors last:border-0 hover:text-brand-600"
-                      >
-                        {r.label}
-                        <ArrowUpRight className="size-4 shrink-0 text-brand-500 transition-transform duration-500 group-hover:rotate-45" />
-                      </Link>
-                    </li>
-                  ))}
+                  {post.related
+                    .filter((r) => !isHidden(r.href))
+                    .map((r) => (
+                      <li key={r.href}>
+                        <Link
+                          href={r.href}
+                          className="group flex min-h-11 items-center justify-between gap-3 border-b border-line py-2 font-medium text-ink transition-colors last:border-0 hover:text-brand-600"
+                        >
+                          {r.label}
+                          <ArrowUpRight className="size-4 shrink-0 text-brand-500 transition-transform duration-500 group-hover:rotate-45" />
+                        </Link>
+                      </li>
+                    ))}
                 </ul>
               </div>
             </Reveal>

@@ -26,6 +26,7 @@ import { AppointmentForm } from "@/components/page/appointment-form";
 import { Button } from "@/components/ui/button";
 import { Reveal, RevealGroup, RevealItem } from "@/components/motion/reveal";
 import { JsonLd, pageSchema } from "@/lib/schema";
+import { social } from "@/lib/seo";
 
 const title = "Dental Office in Media, PA | Media Brite Smile";
 const description = `Media Brite Smile, ${site.address.full}. Call ${site.phone.display} for appointments, directions and opening hours in Delaware County.`;
@@ -34,6 +35,7 @@ export const metadata: Metadata = {
   title: { absolute: title },
   description,
   alternates: { canonical: "/contact-us" },
+  ...social("/contact-us", title, description),
 };
 
 const crumbs: Crumb[] = [{ label: "Home", href: "/" }, { label: "Contact Us" }];

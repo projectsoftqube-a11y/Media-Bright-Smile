@@ -35,6 +35,7 @@ import { Seal } from "@/components/ui/seal";
 import { ToothWatermark } from "@/components/ui/icons";
 import { Reveal, RevealGroup, RevealItem } from "@/components/motion/reveal";
 import { cn } from "@/lib/utils";
+import { JsonLd, pageSchema } from "@/lib/schema";
 import { LegalToc } from "./legal-toc";
 
 /** A document title as it reads mid-sentence: "Web Accessibility" -> "web accessibility statement" (acronyms such as HIPAA keep their capitals). */
@@ -82,6 +83,14 @@ export function LegalPage({ doc }: { doc: LegalDoc }) {
 
   return (
     <>
+      <JsonLd
+        data={pageSchema({
+          path: doc.href,
+          name: doc.metaTitle ?? `${doc.title} | ${site.name}`,
+          description: doc.description,
+          crumbs: [{ label: "Home", href: "/" }, { label: doc.title }],
+        })}
+      />
       <Hero doc={doc} minutes={minutes} />
       {doc.glance.length > 0 && <Glance doc={doc} />}
 

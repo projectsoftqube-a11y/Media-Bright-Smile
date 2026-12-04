@@ -10,6 +10,7 @@ import { SectionHead } from "@/components/page/section-head";
 import { FaqAccordion } from "@/components/page/faq-accordion";
 import { CtaBand } from "@/components/page/cta-band";
 import { Reveal } from "@/components/motion/reveal";
+import { social } from "@/lib/seo";
 
 /** All three doctor pages are prerendered from generateStaticParams. */
 export const instant = false;
@@ -28,7 +29,7 @@ export async function generateMetadata({ params }: PageProps<"/about-us/[doctor]
     title: { absolute: title },
     description,
     alternates: { canonical: doctor.href },
-    openGraph: { title, description, url: doctor.href, images: [doctor.image] },
+    ...social(doctor.href, title, description),
   };
 }
 

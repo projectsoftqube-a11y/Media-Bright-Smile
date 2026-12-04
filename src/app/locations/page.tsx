@@ -8,11 +8,18 @@ import { WordReveal } from "@/components/motion/split-words";
 import { Reveal } from "@/components/motion/reveal";
 import { AreaFinder } from "@/components/location/area-finder";
 import { Visit } from "@/components/sections/visit";
+import { absoluteUrl, social } from "@/lib/seo";
+import { JsonLd, pageSchema } from "@/lib/schema";
 
+const title = "Areas We Serve in Delaware County, PA | Media Brite Smile";
+const description = `Family, cosmetic and implant dentistry at ${site.address.full}, for patients from Swarthmore, Springfield, Wallingford and ${site.serviceAreas.length - 3} more Delaware County towns.`;
+
+/* Served at /areas-we-serve (rewrite); /locations itself redirects there, so the canonical is the sitemap URL. */
 export const metadata: Metadata = {
-  title: "Areas We Serve",
-  description: `Media Brite Smile welcomes patients from ${site.serviceAreas.join(", ")}, PA. Family, cosmetic and implant dentistry at ${site.address.full}.`,
-  alternates: { canonical: "/locations" },
+  title: { absolute: title },
+  description,
+  alternates: { canonical: "/areas-we-serve" },
+  ...social("/areas-we-serve", title, description),
 };
 
 const stats = [
@@ -23,6 +30,26 @@ const stats = [
 export default function LocationsPage() {
   return (
     <>
+      <JsonLd
+        data={pageSchema({
+          path: "/areas-we-serve",
+          name: title,
+          description,
+          type: "CollectionPage",
+          crumbs: [{ label: "Home", href: "/" }, { label: "Areas We Serve" }],
+          extra: [
+            {
+              "@type": "ItemList",
+              itemListElement: locations.map((l, i) => ({
+                "@type": "ListItem",
+                position: i + 1,
+                name: `Dentist near ${l.name}, PA`,
+                url: absoluteUrl(l.href),
+              })),
+            },
+          ],
+        })}
+      />
       <section
         className="relative overflow-hidden bg-pearl pt-30 pb-14 lg:pt-36 lg:pb-20"
         aria-labelledby="locations-title"

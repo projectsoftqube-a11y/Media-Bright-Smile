@@ -10,6 +10,7 @@ import { WhoYouSee } from "@/components/page/who-you-see";
 import { ImageReveal } from "@/components/motion/image-reveal";
 import { Reveal, RevealGroup, RevealItem } from "@/components/motion/reveal";
 import { JsonLd, pageSchema } from "@/lib/schema";
+import { social } from "@/lib/seo";
 
 const title = "Meet Our Dental Team | Media Brite Smile, Media, PA";
 const description =
@@ -19,6 +20,7 @@ export const metadata: Metadata = {
   title: { absolute: title },
   description,
   alternates: { canonical: "/about-us/meet-the-staff" },
+  ...social("/about-us/meet-the-staff", title, description),
 };
 
 const crumbs: Crumb[] = [

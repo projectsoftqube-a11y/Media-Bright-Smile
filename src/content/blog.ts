@@ -14,6 +14,8 @@ export type BlogBlock =
 export type BlogPost = {
   slug: string;
   title: string;
+  /** search and share title, when the H1 repeats another post's (old-site duplicates) */
+  seoTitle?: string;
   /** meta description and card excerpt */
   description: string;
   /** ISO date the post was published on the old site */

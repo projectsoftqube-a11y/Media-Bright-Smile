@@ -12,6 +12,7 @@ import { Steps } from "@/components/page/bits";
 import { ImageReveal } from "@/components/motion/image-reveal";
 import { Reveal, RevealGroup, RevealItem } from "@/components/motion/reveal";
 import { JsonLd, pageSchema } from "@/lib/schema";
+import { social } from "@/lib/seo";
 
 const title = "Smile Makeover Before and After | Media, PA";
 const description =
@@ -21,6 +22,7 @@ export const metadata: Metadata = {
   title: { absolute: title },
   description,
   alternates: { canonical: "/about-us/smile-gallery" },
+  ...social("/about-us/smile-gallery", title, description),
   // Developer Q&A 19 Nov: out of the index (and the menu and sitemap) until at least one consented
   // before-and-after case exists. The URL stays live so existing links keep working.
   // When cases arrive: remove this, add an ImageGallery schema node and put the page back in the menu.
