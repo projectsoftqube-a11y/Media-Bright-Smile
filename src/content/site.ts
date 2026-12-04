@@ -45,6 +45,8 @@ export const site = {
     yelp: "https://www.yelp.com/biz/media-brite-smile-media",
   },
   bookingHref: "/patient-information/scheduling",
+  /** Google Tag Manager container (loaded in src/app/layout.tsx on production builds only) */
+  gtmId: "GTM-NQWKNWTW",
   /** Town pages from the approved sitemap (Media is the office itself; Philadelphia is a mention only). */
   serviceAreas: [
     "Rose Valley",

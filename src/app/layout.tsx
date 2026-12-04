@@ -1,6 +1,7 @@
 import { Suspense } from "react";
 import type { Metadata, Viewport } from "next";
 import { Plus_Jakarta_Sans } from "next/font/google";
+import { GoogleTagManager } from "@next/third-parties/google";
 import { SmoothScroll } from "@/components/providers/smooth-scroll";
 import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
@@ -11,6 +12,13 @@ import { OfferTab } from "@/components/layout/offer-tab";
 import { site } from "@/content/site";
 import { OG_SIZE, ogImageUrl } from "@/lib/seo";
 import "./globals.css";
+
+/**
+ * Google Tag Manager on production builds only: not in `next dev`, and not on Vercel preview
+ * deploys (VERCEL_ENV=preview), so test visits stay out of the analytics. It loads after the page
+ * is interactive (next/script afterInteractive), so it never delays the first paint or the LCP image.
+ */
+const loadGtm = process.env.NODE_ENV === "production" && process.env.VERCEL_ENV !== "preview";
 
 const jakarta = Plus_Jakarta_Sans({
   variable: "--font-jakarta",
@@ -55,6 +63,7 @@ export const viewport: Viewport = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className={jakarta.variable}>
+      {loadGtm && <GoogleTagManager gtmId={site.gtmId} />}
       <body>
         <a
           href="#main"
