@@ -56,7 +56,13 @@ export const metadata: Metadata = {
   // Google Business Profile website verification sits beside it; keep both after verifying
   verification: {
     google: "VU7qKbFujCW51BmIbY9qYYL09TaU8jgDAdMQT6l0COc",
-    other: { "business-profile-verification": "RtykMIuFkU2Im1S0O5vfidBOv5RZbfAWM-zW-9Yhbu8" },
+    // two tokens: Google issued a second one (Dec 2026); either may be the one the profile checks
+    other: {
+      "business-profile-verification": [
+        "RtykMIuFkU2Im1S0O5vfidBOv5RZbfAWM-zW-9Yhbu8",
+        "XyYy60rCa7lnqpjESRyOFxWpzbNznZUvq3TrcdwWY1g",
+      ],
+    },
   },
 };
 
