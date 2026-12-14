@@ -53,7 +53,11 @@ export const metadata: Metadata = {
   twitter: { card: "summary_large_image" },
   alternates: { canonical: "/" },
   // Google Search Console ownership (HTML tag method); keep while the property is verified
-  verification: { google: "VU7qKbFujCW51BmIbY9qYYL09TaU8jgDAdMQT6l0COc" },
+  // Google Business Profile website verification sits beside it; keep both after verifying
+  verification: {
+    google: "VU7qKbFujCW51BmIbY9qYYL09TaU8jgDAdMQT6l0COc",
+    other: { "business-profile-verification": "RtykMIuFkU2Im1S0O5vfidBOv5RZbfAWM-zW-9Yhbu8" },
+  },
 };
 
 export const viewport: Viewport = {
