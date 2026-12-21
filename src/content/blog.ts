@@ -1,8 +1,9 @@
 /* --------------------------------------------------------------------------
    Blog posts carried over from the practice's existing website
-   (mediabritesmile.com/blog). Text is kept word for word; each post keeps its
-   original slug so links to /blog/<slug> keep working. Images come from the
-   old site and are recorded in docs/image-licenses.md (license to confirm).
+   (mediabritesmile.com/blog). Each post keeps its original slug so links to
+   /blog/<slug> keep working. The old text is word for word, plus one paragraph
+   added to each post when the dates were rescheduled (21 Dec 2026). Images come
+   from the old site and are recorded in docs/image-licenses.md (license to confirm).
 -------------------------------------------------------------------------- */
 
 export type BlogBlock =
@@ -18,7 +19,7 @@ export type BlogPost = {
   seoTitle?: string;
   /** meta description and card excerpt */
   description: string;
-  /** ISO date the post was published on the old site */
+  /** ISO publish date, as rescheduled on 21 Dec 2026 (the old site had 6 and 8 Dec 2025) */
   date: string;
   category: string;
   image: { src: string; alt: string; width: number; height: number };
@@ -35,7 +36,7 @@ const welcomePost: BlogPost[] = [
     title: "Welcome to Your Dentist in Media",
     description:
       "At Media Brite Smile, we understand the importance of having a dental practice that provides you with exceptional care. Our staff is committed to serving every patient with attentive care and quality dental work.",
-    date: "2025-12-08",
+    date: "2026-12-21",
     category: "Media, PA Dental Care",
     image: {
       src: "/images/blog/welcome-to-your-dentist-in-media.jpg",
@@ -58,6 +59,10 @@ const welcomePost: BlogPost[] = [
       {
         type: "p",
         text: "Our practice provides general dentistry services including the prevention, diagnosis, and treatment of a wide variety of conditions and diseases that affect your teeth, gums, and oral health.",
+      },
+      {
+        type: "p",
+        text: "Three dentists see patients at our practice, so your care can stay in one place as your needs change. Dr. Zan Chaudhary provides general and cosmetic dentistry and is Invisalign certified. Dr. Sanketkumar Suvagiya focuses on restorative work such as crowns, bridges and root canals, and Dr. Bhadresh Makani focuses on dental implants. New patients are welcome, and a first appointment runs longer than a routine check-up because the examination is more thorough.",
       },
       { type: "h3", text: "Our Practice’s Mission" },
       {
@@ -96,7 +101,7 @@ export const postTopic = (post: BlogPost) =>
       : "general";
 
 /**
- * Newest first. Many old posts share a publish date, so within one date the
+ * Newest first. If posts share a publish date, within that date the
  * topics take turns (implants, aligners, ...) instead of nine aligner posts in a row.
  */
 export const latestPosts = () => {
