@@ -3,7 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
-import { AnimatePresence, motion } from "motion/react";
+import { motion } from "motion/react";
 import { ArrowRight } from "lucide-react";
 import { faqs, site } from "@/content/site";
 import { SplitReveal } from "@/components/motion/split-reveal";
@@ -196,30 +196,31 @@ export function Faq() {
                   </button>
                 </h3>
 
-                <AnimatePresence initial={false}>
-                  {isOpen && (
-                    <motion.div
-                      id={id}
-                      role="region"
-                      initial={{ height: 0 }}
-                      animate={{ height: "auto" }}
-                      exit={{ height: 0 }}
-                      transition={{ duration: 0.6, ease: ease.inOut }}
-                      className="overflow-hidden"
-                    >
-                      <motion.div
-                        initial={{ opacity: 0, y: 14 }}
-                        animate={{ opacity: 1, y: 0 }}
-                        exit={{ opacity: 0 }}
-                        transition={{ duration: 0.5, ease: ease.out, delay: 0.12 }}
-                        className="pb-6 pl-[2.5rem] md:pr-14 md:pl-[3.25rem]"
-                      >
-                        <p className="leading-relaxed text-body md:text-[1.0625rem]">{f.a}</p>
-                        <FaqLink link={f.link} />
-                      </motion.div>
-                    </motion.div>
+                {/* Every answer stays in the HTML (grid-rows collapse) so search engines read all of them and they
+                    match the FAQPage schema; a closed one is inert, so its link is out of the tab order. */}
+                <div
+                  id={id}
+                  role="region"
+                  inert={!isOpen}
+                  className={cn(
+                    "grid transition-[grid-template-rows] duration-600 ease-in-out-circ",
+                    isOpen ? "grid-rows-[1fr]" : "grid-rows-[0fr]",
                   )}
-                </AnimatePresence>
+                >
+                  <div className="min-h-0 overflow-hidden">
+                    <div
+                      className={cn(
+                        "pb-6 pl-[2.5rem] transition-[opacity,translate] md:pr-14 md:pl-[3.25rem]",
+                        isOpen
+                          ? "translate-y-0 opacity-100 delay-120 duration-500 ease-out-expo"
+                          : "translate-y-3.5 opacity-0 duration-300",
+                      )}
+                    >
+                      <p className="leading-relaxed text-body md:text-[1.0625rem]">{f.a}</p>
+                      <FaqLink link={f.link} />
+                    </div>
+                  </div>
+                </div>
               </div>
             );
           })}

@@ -1,7 +1,8 @@
 /* --------------------------------------------------------------------------
    GENERATED from browser-saved pages of the practice's existing blog
    (Downloads/AllBlogs). Text is word for word; headings and lists that the old
-   theme styled as plain paragraphs are restored. Regenerate rather than edit.
+   theme styled as plain paragraphs are restored. Since edited by hand: new dates
+   and one added paragraph per post (21 Dec 2026), so do not regenerate over it.
 -------------------------------------------------------------------------- */
 
 import type { BlogPost } from "./blog";
@@ -12,7 +13,7 @@ export const importedPosts: BlogPost[] = [
     title: "Crowded Teeth Treatment in Media",
     description:
       "Teeth crowding is a condition of misaligned teeth. Your teeth become twisted, overlapped, or bunched up as a result of a shortage of space.",
-    date: "2025-12-08",
+    date: "2026-12-20",
     category: "Media, PA Dental Care",
     related: [
       {
@@ -49,6 +50,10 @@ export const importedPosts: BlogPost[] = [
           "Making you bite your tongue or inner cheeks when speaking or eating",
           "Making speech difficult",
         ],
+      },
+      {
+        type: "p",
+        text: "Crowding also makes teeth harder to keep clean. Where two teeth overlap, a toothbrush cannot reach every surface, and plaque left in those spots can lead to decay and sore, inflamed gums. Flossing once a day helps, and so do regular professional cleanings. If your floss keeps catching or tearing in the same place, mention it at your next check-up, because it can point to hardened tartar, a worn filling or the start of decay.",
       },
       {
         type: "p",
@@ -121,7 +126,7 @@ export const importedPosts: BlogPost[] = [
     title: "How Invisalign Works in Media",
     seoTitle: "Invisalign: An Alternative to Metal Braces in Media",
     description: "Invisalign is an effective alternative treatment to metal braces for teeth straightening.",
-    date: "2025-12-08",
+    date: "2026-12-16",
     category: "Media, PA Dental Care",
     related: [
       {
@@ -149,6 +154,10 @@ export const importedPosts: BlogPost[] = [
       {
         type: "p",
         text: "Invisalign is good at what it does: straightening teeth. Invisalign has its own strengths and weaknesses. For example, with severe overbites, metal braces do better. Call us to book a complimentary consultation to find out if Invisalign can work for you.",
+      },
+      {
+        type: "p",
+        text: "As a general guide, clear aligners work well for crowding, spacing, mild to moderate bite problems, and teeth that have shifted after earlier orthodontic treatment. Severe crowding and bite problems that come from the position of the jaws usually need fixed braces. We do not offer fixed braces at Media Brite Smile, so if they are the better option for you, we will tell you at the consultation and refer you to an orthodontist.",
       },
       {
         type: "h2",
@@ -211,7 +220,7 @@ export const importedPosts: BlogPost[] = [
     title: "How Invisalign Works in Media",
     seoTitle: "What Is Invisalign and How Does It Work?",
     description: "Invisalign is a teeth straightening treatment. To understand how it works, read on.",
-    date: "2025-12-08",
+    date: "2026-12-12",
     category: "Media, PA Dental Care",
     related: [
       {
@@ -281,6 +290,10 @@ export const importedPosts: BlogPost[] = [
         text: "Straightening teeth: Invisalign aligners straighten teeth incrementally throughout the treatment period. They deliver a force that puts pressure on your teeth. Your teeth move slightly to match the aligners. Each new set is designed a bit straighter and does the same work. By the end of your treatment, there is a significant change in the alignment of your teeth.",
       },
       {
+        type: "p",
+        text: "Changing to a new set is the part people ask about most. Expect pressure or tightness for a day or two rather than pain. That feeling is the aligner doing its job, and it settles as the teeth move. The first few sets are usually the most noticeable. Some people like to switch to a new set at bedtime, so that the tightest hours pass while they are asleep.",
+      },
+      {
         type: "h2",
         text: "Why Invisalign?",
       },
@@ -314,7 +327,7 @@ export const importedPosts: BlogPost[] = [
     seoTitle: "Straighten Crooked Teeth Discreetly With Invisalign",
     description:
       "Invisalign is a dental innovation that provides dental patients with a way to straighten teeth discreetly.",
-    date: "2025-12-08",
+    date: "2026-12-08",
     category: "Media, PA Dental Care",
     related: [
       {
@@ -369,6 +382,10 @@ export const importedPosts: BlogPost[] = [
       },
       {
         type: "p",
+        text: "You can see where your teeth are heading before you commit. The Invisalign software maps how your teeth are planned to move and shows the expected result, along with the stages in between, so you can ask questions about the plan before any aligners are made. Once treatment is under way, review visits are usually every 6 to 8 weeks, and you take 3 to 4 sets of aligners home each time.",
+      },
+      {
+        type: "p",
         text: "Invisalign aligners are removable, so the patient can take them out for meals, brushing, and flossing.",
       },
       {
@@ -404,7 +421,7 @@ export const importedPosts: BlogPost[] = [
     title: "Invisalign Treatment for Crowded Teeth in Media",
     description:
       "“Crowded teeth” is a dental problem caused by too little space for teeth to come through normally, which makes them come through at the wrong angle.",
-    date: "2025-12-08",
+    date: "2026-12-04",
     category: "Media, PA Dental Care",
     related: [
       {
@@ -460,6 +477,10 @@ export const importedPosts: BlogPost[] = [
         text: "Invisalign for crowded teeth can fix the above problems by aligning your teeth properly to improve your bite and give you confidence.",
       },
       {
+        type: "p",
+        text: "Crowding is not only a childhood problem. Teeth can shift at any age, and many adults who ask about Invisalign wore braces when they were younger and have since seen their teeth move. The lower front teeth are a common place to notice it. If yours look tighter than they did a few years ago, compare them with an older photo and mention the change at your next check-up, because mild crowding is usually simpler to correct than severe crowding.",
+      },
+      {
         type: "h2",
         text: "How can Invisalign fix crowded teeth?",
       },
@@ -500,7 +521,7 @@ export const importedPosts: BlogPost[] = [
     title: "Invisalign in Media",
     description:
       "Invisalign is a brand name for clear aligners that are worn over a period of time to straighten teeth.",
-    date: "2025-12-08",
+    date: "2026-11-30",
     category: "Media, PA Dental Care",
     related: [
       {
@@ -572,6 +593,10 @@ export const importedPosts: BlogPost[] = [
       },
       {
         type: "p",
+        text: "It helps to bring a few questions of your own. Ask whether aligners suit your bite, how long your plan is likely to take, how many hours a day you will need to wear them, and exactly what the price covers, including retainers at the end. If you have a wedding, a move or a long trip coming up, mention the dates, because review visits can be planned around them. You should leave knowing the plan, the time and the cost before you decide.",
+      },
+      {
+        type: "p",
         text: "Are you looking for options to straighten your teeth? Speak with an Invisalign dentist today.",
       },
     ],
@@ -588,7 +613,7 @@ export const importedPosts: BlogPost[] = [
     seoTitle: "Living With Invisalign: What to Expect",
     description:
       "Invisalign refers to a brand name for flexible plastic aligners made of a thermoplastic material used to straighten teeth.",
-    date: "2025-12-08",
+    date: "2026-11-26",
     category: "Media, PA Dental Care",
     related: [
       {
@@ -675,6 +700,10 @@ export const importedPosts: BlogPost[] = [
       },
       {
         type: "p",
+        text: "A few small habits make daily life with aligners easier. Keep the case with you and use it every time, because aligners wrapped in a napkin are easily thrown away. Rinse them in cool or lukewarm water, since hot water can warp the plastic. Take them out for coffee, tea and sugary drinks, and stick to plain water while they are in. If you lose or crack a set, call your dentist before moving on to the next one.",
+      },
+      {
+        type: "p",
         text: "Book an appointment with our Invisalign dentist to find out how to get started with your Invisalign treatment.",
       },
     ],
@@ -690,7 +719,7 @@ export const importedPosts: BlogPost[] = [
     title: "How Invisalign Works in Media",
     description:
       "Invisalign is a teeth straightening treatment. It is a popular alternative to traditional metal braces.",
-    date: "2025-12-08",
+    date: "2026-11-22",
     category: "Media, PA Dental Care",
     related: [
       {
@@ -738,6 +767,10 @@ export const importedPosts: BlogPost[] = [
       {
         type: "p",
         text: "After treatment is completed, you may need to wear a retainer to maintain your straight teeth.",
+      },
+      {
+        type: "p",
+        text: "Retainers matter because teeth can drift back toward their old position after any orthodontic treatment. The bone and tissue around them need time to settle, and wearing a retainer holds everything in place while that happens and in the years that follow. Keep it clean, store it in its case, and tell your dentist if it cracks or starts to feel tight. Tightness can be an early sign that your teeth have begun to move.",
       },
       {
         type: "h2",
@@ -796,7 +829,7 @@ export const importedPosts: BlogPost[] = [
     title: "Invisalign Treatment for Crooked Teeth in Media",
     description:
       "Crooked teeth can ruin the beauty of your smile. If you have crooked teeth, don’t worry, an Invisalign dentist can help you straighten crooked teeth using Invisalign…",
-    date: "2025-12-08",
+    date: "2026-11-18",
     category: "Media, PA Dental Care",
     related: [
       {
@@ -832,6 +865,10 @@ export const importedPosts: BlogPost[] = [
       {
         type: "p",
         text: "Invisalign braces are clear aligners that are custom-fit for a dental patient with misaligned or crooked teeth. A patient usually wears these aligners for at least 22 hours a day and they slowly move the teeth into position over about six months for children and a year for adults, depending on the condition of the teeth.",
+      },
+      {
+        type: "p",
+        text: "For teenagers, the main question is commitment. Aligners only move teeth while they are being worn, so leaving them out for long stretches slows everything down. A simple routine helps, with aligners out for meals, teeth brushed, and aligners straight back in. Keeping the case in a school bag cuts down on lost sets. A consultation is a good time for parents and teens to talk honestly about whether that routine will work.",
       },
       {
         type: "h2",
@@ -886,7 +923,7 @@ export const importedPosts: BlogPost[] = [
     title: "Best Candidate for Dental Implants Near Me in Media",
     description:
       "A dental implant is a biocompatible fixture that is surgically placed into the jawbone underneath an area with missing teeth, so it can fuse with the bone to…",
-    date: "2025-12-08",
+    date: "2026-12-18",
     category: "Media, PA Dental Care",
     related: [
       {
@@ -941,6 +978,10 @@ export const importedPosts: BlogPost[] = [
         type: "p",
         text: "If you’re considering getting a dental implant, you should visit your dentist to find out whether you’re a suitable candidate for the treatment. This will depend on the position of the missing tooth in your mouth, the quality and quantity of jawbone in the area with the gap, and your general health. But most adults can successfully get implants if the necessary preparations are made through additional dental procedures and/or a change in your lifestyle habits. Please visit your dentist to learn more about dental implants in Media and how they can help to restore the function and aesthetics of your mouth.",
       },
+      {
+        type: "p",
+        text: "At Media Brite Smile, the question of bone is answered with a CBCT 3D scan rather than by eye. The scan shows how much bone is available and where the nerve and sinus sit. Active gum disease is treated first, and it helps to tell your dentist about smoking, diabetes and any medications you take, because these can affect healing. If your tooth has been missing for years, don’t rule yourself out. Bone does shrink in a long-standing gap, but that often changes the plan rather than ending it.",
+      },
     ],
     image: {
       src: "/images/blog/implant-candidate-xray-review.jpg",
@@ -953,7 +994,7 @@ export const importedPosts: BlogPost[] = [
     slug: "dental-implant-specialist-in-media",
     title: "Dental Implant Specialist in Media",
     description: "Dental implants are artificial teeth that replace your missing teeth.",
-    date: "2025-12-08",
+    date: "2026-12-14",
     category: "Media, PA Dental Care",
     related: [
       {
@@ -989,6 +1030,10 @@ export const importedPosts: BlogPost[] = [
       {
         type: "p",
         text: "There are some situations where one specialist is preferred over the others. We will help you make the right choice.",
+      },
+      {
+        type: "p",
+        text: "At Media Brite Smile, implants are placed by Dr. Bhadresh Makani DDS, who trained at New York University College of Dentistry and has placed thousands of implants. His work covers single implants, implant-supported bridges, implant-retained dentures and full-arch treatment. Cases are planned on a CBCT 3D scan, which shows the bone in three dimensions, so the position, angle and depth of the implant are worked out before the day of treatment.",
       },
       {
         type: "h2",
@@ -1040,7 +1085,7 @@ export const importedPosts: BlogPost[] = [
     seoTitle: "Benefits of Dental Implants for Missing Teeth",
     description:
       "We continue to transform smiles and improve the quality of life for our patients. Dental implants offer a solution to replacing missing teeth.",
-    date: "2025-12-08",
+    date: "2026-12-10",
     category: "Media, PA Dental Care",
     related: [
       {
@@ -1097,6 +1142,10 @@ export const importedPosts: BlogPost[] = [
         type: "p",
         text: "Dental implants require the same care as natural teeth. Discuss any concerns with our implant dentists. They are trained to use state-of-the-art technology to make the procedure a complete success.",
       },
+      {
+        type: "p",
+        text: "Looking after an implant means brushing twice a day, cleaning around the implant crown with floss or an interdental brush, and keeping up with regular check-ups. An implant cannot decay, but the gum and bone around it can still become inflamed, and that is a common reason implants fail. If you notice bleeding, swelling or a crown that feels loose, have it checked soon rather than waiting for your next cleaning.",
+      },
     ],
     image: {
       src: "/images/blog/dental-implants-near-me-in-media-2.jpg",
@@ -1110,7 +1159,7 @@ export const importedPosts: BlogPost[] = [
     title: "Dental Implants in Media",
     seoTitle: "Why You Might Need a Dental Implant",
     description: "Dental implants are considered the standard of care for prosthetic replacement of missing teeth.",
-    date: "2025-12-08",
+    date: "2026-12-06",
     category: "Media, PA Dental Care",
     related: [
       {
@@ -1159,6 +1208,10 @@ export const importedPosts: BlogPost[] = [
         text: "When your tooth is lost, you have three options: a dental implant, a fixed bridge, or a removable appliance. Each has its own merit. In this article, we explore the first option: a dental implant.",
       },
       {
+        type: "p",
+        text: "The other two options have their place. A bridge is anchored to the teeth on either side of the gap, so it can make sense when those teeth already need crowns. A removable partial denture can replace several teeth without surgery, and it comes out for cleaning. An implant stands on its own and leaves the neighboring teeth untouched, but it needs enough bone and several months of healing. The right choice depends on the condition of your whole mouth, not only on the gap.",
+      },
+      {
         type: "h2",
         text: "How is a dental implant procedure performed?",
       },
@@ -1203,7 +1256,7 @@ export const importedPosts: BlogPost[] = [
     title: "Dental Implants in Media",
     description:
       "Simply put, a dental implant is an artificial tooth root. A dental implant takes the place of an extracted tooth root.",
-    date: "2025-12-08",
+    date: "2026-12-02",
     category: "Media, PA Dental Care",
     related: [
       {
@@ -1285,6 +1338,10 @@ export const importedPosts: BlogPost[] = [
       },
       {
         type: "p",
+        text: "The first few days after surgery are usually the most noticeable part of recovery. Some swelling, tenderness or bruising is common and tends to ease day by day. Eating soft foods, chewing on the other side, keeping the area clean as instructed and not smoking all help the site heal. Call the practice if bleeding does not slow down, or if pain or swelling gets worse after the first few days instead of better.",
+      },
+      {
+        type: "p",
         text: "Dental implants will improve your speech and chewing ability while also enhancing the appearance of your smile. To learn more about risks, benefits, and recovery, call us for a consultation.",
       },
     ],
@@ -1299,7 +1356,7 @@ export const importedPosts: BlogPost[] = [
     slug: "dental-implants-associated-costs-in-media-pa",
     title: "Dental Implants – Associated Costs in Media, PA",
     description: "Many dental professionals today consider dental implants the standard of care for tooth replacement.",
-    date: "2025-12-08",
+    date: "2026-11-28",
     category: "Media, PA Dental Care",
     related: [
       {
@@ -1337,6 +1394,10 @@ export const importedPosts: BlogPost[] = [
           "The cost of the replacement crown",
           "The complexity of your case, which affects the cost of dental services and the dental materials used",
         ],
+      },
+      {
+        type: "p",
+        text: "When you compare quotes, check what each one includes. A finished implant has three parts, which are the post in the jawbone, the abutment that connects it, and the crown on top. A low advertised price does not always cover all three. At Media Brite Smile, the published starting price does, and you are given your exact figure before treatment is booked. We also bill dental insurance directly, and CareCredit can spread the cost over monthly payments.",
       },
       {
         type: "h2",
@@ -1385,7 +1446,7 @@ export const importedPosts: BlogPost[] = [
     title: "Invisalign for Adults in Media",
     description:
       "Because Invisalign offers a comfortable, less conspicuous, and more convenient alternative for straightening crooked teeth without metal braces, more adults are going ahead with treatment.",
-    date: "2025-12-08",
+    date: "2026-11-16",
     category: "Media, PA Dental Care",
     related: [
       {
@@ -1427,6 +1488,10 @@ export const importedPosts: BlogPost[] = [
         text: "The necessary procedures will be determined when designing your orthodontic treatment plan. If Invisalign is right for you, the dentist will proceed with your treatment planning using 3D computer imaging technology to design the complete treatment plan from your current teeth position to the final desired position. This plan is then used to design a series of custom-made aligners. Each set is worn for two weeks, during which time it moves specific teeth incrementally toward the desired position. After 14 days, you will switch out that set of aligners with the next one in the series to continue moving your teeth. This process will continue until the final teeth position is achieved at the end of your treatment.",
       },
       {
+        type: "p",
+        text: "Adults often start with dental work already in place, and it affects the plan. Teeth with crowns or fillings can usually be moved, but a dental implant is fused to the bone and stays where it is, so the other teeth have to be planned around it. Gum health matters too, and any active gum disease or decay should be treated before aligners begin. Tell your dentist about earlier braces, implants, bridges and any teeth you have had removed.",
+      },
+      {
         type: "h2",
         text: "Start Your Invisalign Treatment",
       },
@@ -1451,7 +1516,7 @@ export const importedPosts: BlogPost[] = [
     title: "Dental Implant Specialist in Media",
     seoTitle: "How to Choose a Dental Implant Specialist",
     description: "Choose the right dental implant specialist if you’re planning to get dental implants.",
-    date: "2025-12-08",
+    date: "2026-11-24",
     category: "Media, PA Dental Care",
     related: [
       {
@@ -1520,6 +1585,10 @@ export const importedPosts: BlogPost[] = [
       },
       {
         type: "p",
+        text: "The consultation is your chance to check these points for yourself. Ask who will place the implant and who will fit the crown, how often they treat cases like yours, and whether the treatment is planned on a 3D scan. Ask what happens if there is not enough bone, and what the quoted price includes. Good answers are specific to your mouth and easy to follow. If something is unclear, ask for it to be explained again before you agree to anything.",
+      },
+      {
+        type: "p",
         text: "Replacing missing teeth has many benefits. A dental implant is the most popular treatment for replacing missing teeth. Call us to speak to a dental implant specialist.",
       },
     ],
@@ -1534,7 +1603,7 @@ export const importedPosts: BlogPost[] = [
     slug: "dental-implants-near-me-in-media",
     title: "Dental Implants Near Me in Media",
     description: "Did you recently lose a tooth? Dental implants can help you restore your beautiful smile.",
-    date: "2025-12-08",
+    date: "2026-11-20",
     category: "Media, PA Dental Care",
     related: [
       {
@@ -1558,6 +1627,10 @@ export const importedPosts: BlogPost[] = [
       {
         type: "p",
         text: "Did you recently lose a tooth? Dental implants can help you restore your beautiful smile.",
+      },
+      {
+        type: "p",
+        text: "It is worth having the gap looked at early. Once a tooth is gone, the jawbone underneath starts to shrink, and the teeth on either side can lean into the space. That does not mean you have to rush, or that an older gap cannot be treated, but you may have more options sooner rather than later. If a permanent tooth has only just been knocked out, hold it by the crown, keep it in milk and call a dentist right away, because it can sometimes be saved.",
       },
       {
         type: "h2",
@@ -1644,7 +1717,7 @@ export const importedPosts: BlogPost[] = [
     slug: "teeth-implants-faq-in-media",
     title: "Teeth Implants FAQ in Media",
     description: "Are you considering teeth implants? Here are some answers to frequently asked questions.",
-    date: "2025-12-06",
+    date: "2026-11-14",
     category: "Media, PA Dental Care",
     related: [
       {
@@ -1733,6 +1806,11 @@ export const importedPosts: BlogPost[] = [
         type: "p",
         text: "Dental implants are fixed in place and do not move. They offer one of the most natural and secure tooth replacement options, giving patients confidence in their daily activities.",
       },
+      { type: "h2", text: "Does it hurt to get teeth implants?" },
+      {
+        type: "p",
+        text: "The area is numbed with a local anesthetic, so you should feel pressure rather than sharp pain while the implant is placed. If you feel nervous, nitrous oxide and oral sedation are available at Media Brite Smile. Deeper, hospital-level sedation is not something we provide. Some soreness and swelling in the first few days is normal, and your dentist will explain which pain relief is suitable for you and when to call.",
+      },
       {
         type: "p",
         text: "Call us if you still have questions.",
@@ -1750,7 +1828,7 @@ export const importedPosts: BlogPost[] = [
     title: "Best Dental Implant Dentist Near Me in Media, PA",
     description:
       "Your smile deserves care that helps you feel confident, complete, and proud, and choosing the right dental implant dentist nearby can make all the difference.",
-    date: "2025-12-06",
+    date: "2026-11-12",
     category: "Media, PA Dental Care",
     related: [
       {
@@ -1796,6 +1874,10 @@ export const importedPosts: BlogPost[] = [
         text: "Dental implants are more than a cosmetic solution; they’re a long-term investment in your oral health and overall well-being. Finding a dentist near you who is experienced with implant care means you’ll receive personalized attention, continuity of care, and the convenience of local follow-ups. A nearby dentist who takes time to understand your goals can help you feel informed, comfortable, and confident at every stage.",
       },
       {
+        type: "p",
+        text: "Implant treatment runs over several months, with visits for the consultation and scan, the placement, healing checks, and the final crown, so a short drive makes a real difference. Media Brite Smile is at 8 N Pennell Rd in Media and opens at 8am every weekday, which suits people who want to be seen before work. Patients travel in from Swarthmore, Wallingford, Springfield, Brookhaven, Rose Valley and Aston.",
+      },
+      {
         type: "h2",
         text: "What to look for in the best implant dentist near you",
       },
@@ -1838,7 +1920,7 @@ export const importedPosts: BlogPost[] = [
     title: "Best Dental Implant Dentist in Media, PA",
     description:
       "Your smile plays a big role in how you feel each day, and working with the best implant dentist can help you restore it with lasting results.",
-    date: "2025-12-06",
+    date: "2026-11-10",
     category: "Media, PA Dental Care",
     related: [
       {
@@ -1890,6 +1972,10 @@ export const importedPosts: BlogPost[] = [
         text: "This thoughtful, step-by-step approach helps reduce stress and builds confidence as you move toward a healthier, more complete smile.",
       },
       {
+        type: "p",
+        text: "It also helps to know where the time goes. Treatment usually takes several months from start to finish, but most of that is healing, while the bone grows around the implant and holds it firmly. The appointments themselves are relatively few. If the missing tooth shows when you smile, ask at the consultation about a temporary replacement, so you know what the gap will look like while you heal.",
+      },
+      {
         type: "h2",
         text: "Each step leads to a stronger smile",
       },
@@ -1918,7 +2004,7 @@ export const importedPosts: BlogPost[] = [
     title: "Best Dental Implant Treatment Near Me in Media, PA",
     description:
       "A complete, confident smile can change the way you feel every day, and the right dental implant treatment nearby can help make that possible.",
-    date: "2025-12-06",
+    date: "2026-11-08",
     category: "Media, PA Dental Care",
     related: [
       {
@@ -1950,6 +2036,10 @@ export const importedPosts: BlogPost[] = [
       {
         type: "p",
         text: "Dental implants are artificial structures that include both a prosthetic root and a prosthetic tooth. Surgically inserted into the jaw, they are a reliable solution for replacing missing teeth with restorations that look and feel like your own. Designed to stay securely in place, they restore both the function and appearance of your smile. Whether you’re filling one gap or rebuilding a full set of teeth, implants offer a long-term way to feel more comfortable and confident.",
+      },
+      {
+        type: "p",
+        text: "The right type of treatment depends on how many teeth are missing. For one tooth, that is usually a single implant with its own crown. For several teeth in a row, an implant-supported bridge can fill the space without an implant for every tooth. A loose denture can be made to click onto a small number of implants, and it still comes out for cleaning. When most or all of the teeth in a jaw are missing, All-on-X full-arch treatment is another option. All of these are available at Media Brite Smile.",
       },
       {
         type: "h2",
@@ -1998,7 +2088,7 @@ export const importedPosts: BlogPost[] = [
     title: "Top-Rated Dental Implant Dentist in Media, PA",
     description:
       "Your smile is one of the first things people notice, and working with a top-rated dental implant dentist can help you restore it with confidence.",
-    date: "2025-12-06",
+    date: "2026-11-06",
     category: "Media, PA Dental Care",
     related: [
       {
@@ -2052,6 +2142,10 @@ export const importedPosts: BlogPost[] = [
           "Convenient and reliable care: Being close to home with flexible scheduling makes it easier to stay on track with appointments.",
           "Support throughout the process: From your first visit to your final smile, a great dentist will keep you informed and supported at every step.",
         ],
+      },
+      {
+        type: "p",
+        text: "When you read reviews, look past the star rating. The most useful ones come from people who had the same treatment you are considering, and they describe how clearly the plan was explained, whether the cost matched the quote, and how the practice handled questions afterward. Recent reviews also tell you more than old ones. Then use the consultation to check the same things in person, including who will carry out each stage of your treatment.",
       },
       {
         type: "p",
