@@ -435,7 +435,7 @@ export const offers = [
     value: "$100",
     unit: "off",
     title: "Teeth Whitening",
-    detail: "Reg. $550. Includes a $249 take-home whitening kit with lifetime refills.",
+    detail: "Reg. $550. Includes a $249 take-home whitening kit.",
     tone: "light",
   },
 ] as const;

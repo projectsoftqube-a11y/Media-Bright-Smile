@@ -5,7 +5,6 @@ import { doctorSlugs, getDoctor } from "@/content/doctors";
 import { DoctorHero } from "@/components/doctor/doctor-hero";
 import { DoctorStory } from "@/components/doctor/doctor-story";
 import { DoctorFocus } from "@/components/doctor/doctor-focus";
-import { Reviews } from "@/components/sections/reviews";
 import { SectionHead } from "@/components/page/section-head";
 import { FaqAccordion } from "@/components/page/faq-accordion";
 import { CtaBand } from "@/components/page/cta-band";
@@ -90,7 +89,6 @@ export default async function DoctorPage({ params }: PageProps<"/about-us/[docto
           </Reveal>
         </div>
       </section>
-      <Reviews />
       <CtaBand
         id="doctor-cta-heading"
         title={profile.cta.title}

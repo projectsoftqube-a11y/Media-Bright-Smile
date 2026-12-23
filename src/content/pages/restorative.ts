@@ -13,8 +13,7 @@ export const restorativePages: Record<string, DraftPage> = {
       "Repair or replace damaged and missing teeth in Media, PA: fillings, crowns, root canals, bridges, implants and dentures, all in one practice.",
     h1: "Restorative Dentist in Media, PA",
     intro: [
-      "A restorative dentist repairs teeth that are damaged and replaces teeth that are missing. At Media Brite Smile in Media, PA, every option for both is carried out in the same practice, so you are not referred out halfway through.",
-      "You do not need to know what the fix is called. Tell the team what happened and you will get the options with the costs next to them.",
+      "A restorative dentist repairs damaged teeth and replaces missing ones. At Media Brite Smile in Media, PA, you can receive both types of care in one convenient location, with all treatments performed in the same practice, so there's no need for outside referrals or interruptions in your care.",
     ],
     sections: [
       {
@@ -956,15 +955,23 @@ export const restorativePages: Record<string, DraftPage> = {
         items: [
           {
             type: "p",
-            text: "A bridge spans the gap left by a missing tooth, with a false tooth (called a pontic) in the middle and supports at each end.",
+            text: "A dental bridge fills the space left by a missing tooth. It uses an artificial tooth, called a pontic, to fill the gap and attaches to the natural teeth on either side for support.",
           },
           {
             type: "p",
-            text: "In a fixed bridge, the supports are crowns cemented onto the teeth on either side of the gap, called abutment teeth, or the false tooth is bonded directly to them. A fixed bridge can only be removed by a dentist. A removable bridge attaches with metal clasps or precision attachments, and you take it out to clean it.",
+            text: "There are two main types of bridges:",
           },
           {
             type: "p",
-            text: "Fixed bridges are more stable, which is why they are the more common choice.",
+            text: "Fixed bridge: The replacement tooth is secured to the neighboring teeth with crowns or bonding. It stays in place and can only be removed by a dentist.",
+          },
+          {
+            type: "p",
+            text: "Removable bridge: This type attaches with small clasps or special connectors and can be taken out for cleaning.",
+          },
+          {
+            type: "p",
+            text: "Fixed bridges are generally more stable and are the most common option for replacing missing teeth.",
           },
         ],
       },
@@ -1153,7 +1160,7 @@ export const restorativePages: Record<string, DraftPage> = {
       "Dental implants in Media, PA, from $3,999, with $500 off implant, abutment and crown. CBCT-planned by an NYU-trained implant dentist. Free consultation.",
     h1: "Dental Implants in Media, PA",
     intro: [
-      "A dental implant replaces a missing tooth root with a titanium post, which then holds a crown that functions like the tooth you lost. Placed here by Dr. Bhadresh Makani DDS, who has placed thousands of implants.",
+      "A dental implant replaces the root of a missing tooth with a titanium post, which supports a custom crown designed to look, feel, and function like your natural tooth. At Media Brite Smile, Dr. Bhadresh Makani, DDS, brings extensive experience to the process, having placed thousands of dental implants.",
     ],
     sections: [
       {
@@ -1198,15 +1205,15 @@ export const restorativePages: Record<string, DraftPage> = {
         items: [
           {
             type: "p",
-            text: "Implants at this practice are placed by Dr. Bhadresh Makani DDS, who trained at New York University College of Dentistry and focuses on implant dentistry.",
+            text: "At Media Brite Smile, dental implants are placed by Dr. Bhadresh Makani, DDS, a graduate of New York University College of Dentistry who focuses on implant dentistry.",
           },
           {
             type: "p",
-            text: "Dr. Makani has placed thousands of implants and works across single teeth, implant-supported bridges, overdentures and full-arch reconstruction. Advanced continuing education in implant and full-arch rehabilitation has included training internationally, in Portugal and Brazil.",
+            text: "With thousands of implants placed, Dr. Makani has experience restoring smiles through single-tooth implants, implant-supported bridges, overdentures, and full-arch reconstruction. His advanced training in implant dentistry and full-arch rehabilitation also includes international education in Portugal and Brazil.",
           },
           {
             type: "p",
-            text: "That matters because implant outcomes depend heavily on how well the case is planned and how precisely the post is positioned. It is not a treatment where volume and training are interchangeable with enthusiasm.",
+            text: "Why does experience matter? Successful implant treatment requires careful planning, precision, and a thorough understanding of each patient's needs. Dr. Makani combines extensive hands-on experience with advanced training to help ensure every implant case is thoughtfully planned and precisely placed.",
           },
           {
             type: "link",
@@ -1248,23 +1255,23 @@ export const restorativePages: Record<string, DraftPage> = {
         items: [
           {
             type: "p",
-            text: "Implant cases here are planned on CBCT 3D imaging before anything is booked.",
+            text: "Implant cases at Media Brite Smile are planned using CBCT 3D imaging before treatment begins.",
           },
           {
             type: "p",
-            text: "A CBCT scan shows the bone in three dimensions, so the position, angle and depth of the post are decided on screen rather than judged in the chair.",
+            text: "A CBCT scan provides a three-dimensional view of the bone, allowing the implant's position, angle, and depth to be determined digitally rather than estimated during surgery.",
           },
           {
             type: "p",
-            text: "The plan then drives guided surgery, where a custom guide places the implant exactly where it was planned.",
+            text: "This plan guides the surgical process, with a custom surgical guide helping place the implant precisely where it was planned.",
           },
           {
             type: "p",
-            text: "Impressions are taken with an intraoral scanner, so there is no impression putty.",
+            text: "Impressions are captured using an intraoral scanner, eliminating the need for traditional impression putty.",
           },
           {
             type: "p",
-            text: "That matters because an implant crown that does not seat precisely at the margin collects plaque in the one place you cannot clean.",
+            text: "This precision matters because an implant crown that does not fit properly at the margin can create an area where plaque accumulates and is difficult to remove with routine cleaning.",
           },
         ],
       },
@@ -1400,11 +1407,11 @@ export const restorativePages: Record<string, DraftPage> = {
         items: [
           {
             type: "p",
-            text: "An implant does not decay, but the gum and bone around it can still become inflamed, and that is what causes implants to fail.",
+            text: "Dental implants cannot develop cavities, but the gums and bone surrounding them can still become inflamed. If left untreated, this inflammation can lead to implant complications and eventual failure.",
           },
           {
             type: "p",
-            text: "Brush and floss around it as you would a natural tooth, use whatever interdental brush you are shown, and keep your check-ups. Smoking raises the risk of losing one.",
+            text: "Care for your implant just as you would a natural tooth. Brush and floss daily, use any recommended interdental brushes, and keep up with your regular dental check-ups. Smoking also increases the risk of implant failure, making good oral hygiene and routine maintenance especially important.",
           },
           {
             type: "link",
@@ -1465,8 +1472,8 @@ export const restorativePages: Record<string, DraftPage> = {
       "Full, partial, immediate and implant-retained dentures in Media, PA, plus the relines and repairs that keep them fitting, all from one practice.",
     h1: "Dentures in Media, PA",
     intro: [
-      "Media Brite Smile makes dentures in Media, PA, for people losing some or all of their teeth: full, partial, immediate and implant-retained. The same practice then relines, repairs and checks them for as long as you wear them.",
-      "If you are worried about how they will look or whether you will manage to eat, both are covered honestly below.",
+      "Media Brite Smile provides custom dentures in Media, PA, for patients missing some or all of their teeth. Options include full, partial, immediate, and implant-retained dentures. Our team also provides ongoing care, including relines, repairs, and regular check-ups to keep your dentures comfortable and fitting properly.",
+      "Wondering how your dentures will look or how they might affect eating? We explain what to expect and how to adjust to life with dentures below.",
     ],
     sections: [
       {
@@ -1581,11 +1588,11 @@ export const restorativePages: Record<string, DraftPage> = {
         items: [
           {
             type: "p",
-            text: "An immediate denture is made before your extractions and placed at the appointment where the teeth come out, so you leave with teeth.",
+            text: "An immediate denture is made before your teeth are removed and placed on the same day as your extractions, so you don't have to leave without teeth.",
           },
           {
             type: "p",
-            text: "The gums shrink as they heal over the following months, so an immediate denture usually needs to be relined once healing settles. Some people then move on to a new denture made for the healed shape.",
+            text: "As your gums heal, they naturally shrink and change shape. Because of this, your immediate denture may need to be relined to improve its fit. Once healing is complete, some patients choose to have a new denture made to better fit their healed gums.",
           },
           {
             type: "p",
@@ -3394,7 +3401,7 @@ export const restorativePages: Record<string, DraftPage> = {
       "Most root canals are non-surgical, done through the tooth itself. What that means, when surgery is needed instead, and what happens if one fails.",
     h1: "Non-Surgical Root Canal Treatment",
     intro: [
-      'A non-surgical root canal is the standard way of treating an infected tooth: the infection is cleaned out through the top of the tooth, with no cutting of the gum. At Media Brite Smile in Media, PA, "non-surgical" on a treatment plan simply means this usual approach, not a cheaper or lesser version.',
+      'A non-surgical root canal is the standard treatment for an infected tooth. The infection is removed through an opening in the top of the tooth, without the need for gum surgery. At Media Brite Smile in Media, PA, the term "non-surgical" simply refers to this standard approach. It does not mean a lower-quality or less complete treatment.',
     ],
     sections: [
       {

@@ -39,6 +39,7 @@ export const looks: Record<string, Look> = {
     eyebrow: "Family dentistry",
     hero: T.familyBrushing,
     images: [T.patientRelaxed, null, T.calendar, T.checkupLight, T.childCheckupLeft, T.seniorCheckup, T.cardPayment2],
+    noRating: true,
     dark: 3,
     ...ctaOf(T.familyCare3),
   },

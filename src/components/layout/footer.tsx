@@ -5,7 +5,7 @@ import Link from "next/link";
 import { useEffect, useRef, useState, type ReactNode, type RefObject } from "react";
 import { motion } from "motion/react";
 import { ArrowUpRight, Mail, MapPin, Phone } from "lucide-react";
-import { locations, serviceGroups, site } from "@/content/site";
+import { locations, site } from "@/content/site";
 import { FacebookIcon, GoogleIcon, YelpIcon } from "@/components/ui/icons";
 import { Reveal } from "@/components/motion/reveal";
 import { ease } from "@/lib/motion";
@@ -158,31 +158,6 @@ export function Footer({ year }: { year: ReactNode }) {
               </li>
             ))}
           </ul>
-          {/* Services grouped by category, so each one is easy to find */}
-          <div className="mt-12 grid w-full grid-cols-1 gap-px overflow-hidden rounded-4xl bg-line text-left shadow-[0_30px_70px_-30px_rgb(0_0_0/0.45)] md:grid-cols-3">
-            {serviceGroups.map((g) => (
-              <div key={g.id} className="bg-white p-7 md:p-8">
-                <Link
-                  href={g.href}
-                  className="group flex items-center justify-between gap-3 text-xs font-bold tracking-[0.16em] text-brand-600 uppercase max-xl:min-h-11"
-                >
-                  {g.title}
-                  <span className="grid size-7 place-items-center rounded-full bg-brand-50 text-brand-600 transition-all duration-500 group-hover:rotate-45 group-hover:bg-brand-500 group-hover:text-white">
-                    <ArrowUpRight className="size-3.5" />
-                  </span>
-                </Link>
-                <ul className="mt-5 grid grid-cols-1 gap-x-4 gap-y-2.5 min-[400px]:grid-cols-2 md:grid-cols-1 xl:grid-cols-2">
-                  {g.links.map((l) => (
-                    <li key={l.href}>
-                      <Link href={l.href} className={cn("text-[0.9375rem] text-ink/75 hover:text-brand-700", drawLine)}>
-                        {l.label}
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ))}
-          </div>
           {/* Service areas: highlighted band linking to each location page */}
           <div className="mt-10 flex flex-col items-center gap-4 rounded-4xl bg-white/[0.08] px-6 py-6 ring-1 ring-white/15 lg:flex-row lg:justify-between lg:px-8">
             <p className="flex shrink-0 items-center gap-3 text-left">

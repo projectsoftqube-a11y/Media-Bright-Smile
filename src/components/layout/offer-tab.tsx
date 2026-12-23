@@ -1,5 +1,12 @@
+"use client";
+
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { Gift } from "lucide-react";
+
+/** Pages where the $99 new patient special does not apply (it is not offered for emergency visits). */
+const NO_NEW_PATIENT_SPECIAL = new Set(["/preventative-care/emergency-dentistry"]);
+export const showsNewPatientSpecial = (path: string) => !NO_NEW_PATIENT_SPECIAL.has(path);
 
 /**
  * Special Offers tab, fixed to the middle of the right edge on desktop widths; opens the offers page.
@@ -7,6 +14,8 @@ import { Gift } from "lucide-react";
  * A light sweep runs down the tab and the $99 badge bobs gently (motion-safe only).
  */
 export function OfferTab() {
+  const pathname = usePathname();
+  if (!showsNewPatientSpecial(pathname)) return null;
   return (
     <Link
       href="/special-offers"

@@ -94,8 +94,8 @@ const deals = [
     name: "Teeth Whitening",
     regular: "Regular price $550",
     who: "Professional whitening",
-    includes: ["$249 take-home whitening kit", "Lifetime refills"],
-    body: "The lifetime refills are the part worth noticing. Most whitening is a one-time treatment, and this keeps you topped off afterward.",
+    includes: ["$249 take-home whitening kit", "$450 total with the offer"],
+    body: "Professional whitening for $450 instead of $550, with a $249 take-home whitening kit included so you can keep brightening at home on the schedule your dentist recommends.",
     links: [
       { label: "About teeth whitening", href: "/cosmetic-dentistry/teeth-whitening" },
       { label: "Book whitening", href: site.bookingHref },
@@ -121,8 +121,8 @@ const faqs: QA[] = [
     a: "The implant post, the abutment that connects it, and the crown on top, against a regular price starting at $3,999. A free consultation is included. Ask any practice whether their quoted implant price covers all three parts, because many quote them separately.",
   },
   {
-    q: "Does the whitening kit really come with lifetime refills?",
-    a: "Yes. The $249 take-home kit included with the whitening offer comes with lifetime refills, which is what separates it from a one-time whitening appointment. Results still depend on the type of staining, and whitening does not lighten crowns, veneers or fillings.",
+    q: "What does the whitening offer include?",
+    a: "Professional teeth whitening for $450, which is $100 off the regular $550, with a $249 take-home whitening kit included. Results still depend on the type of staining, and whitening does not lighten crowns, veneers or fillings.",
   },
   {
     q: "How do I claim one of these?",

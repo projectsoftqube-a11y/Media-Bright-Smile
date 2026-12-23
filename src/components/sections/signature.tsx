@@ -44,7 +44,7 @@ const treatments: Treatment[] = [
   },
   {
     title: "Teeth Whitening",
-    kicker: "Take-home kit with lifetime refills",
+    kicker: "$249 take-home kit included",
     offer: "$100 off",
     image: "/images/services/whitening-result.jpg",
     position: "60% 40%",

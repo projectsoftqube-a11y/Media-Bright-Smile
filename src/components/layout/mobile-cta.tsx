@@ -3,7 +3,9 @@
 import Link from "next/link";
 import { AnimatePresence, motion, useMotionValueEvent, useScroll } from "motion/react";
 import { useState } from "react";
-import { CalendarCheck, Phone } from "lucide-react";
+import { usePathname } from "next/navigation";
+import { CalendarCheck, Gift, Phone } from "lucide-react";
+import { showsNewPatientSpecial } from "@/components/layout/offer-tab";
 import { site } from "@/content/site";
 import { ease } from "@/lib/motion";
 
@@ -14,6 +16,7 @@ import { ease } from "@/lib/motion";
 export function MobileCta() {
   const { scrollY } = useScroll();
   const [show, setShow] = useState(false);
+  const special = showsNewPatientSpecial(usePathname());
   useMotionValueEvent(scrollY, "change", (y) => setShow(y > 700));
 
   return (
@@ -37,10 +40,14 @@ export function MobileCta() {
           </a>
           <Link
             href="/special-offers"
-            aria-label="Special offers: new patient special $99"
+            aria-label={special ? "Special offers: new patient special $99" : "Special offers"}
             className="flex h-12 min-w-0 items-center justify-center gap-2 rounded-full bg-white px-2 text-sm font-semibold text-ink transition-colors"
           >
-            <span className="shrink-0 text-lg leading-none font-extrabold text-brand-600">$99</span>
+            {special ? (
+              <span className="shrink-0 text-lg leading-none font-extrabold text-brand-600">$99</span>
+            ) : (
+              <Gift aria-hidden="true" className="size-4 shrink-0 text-brand-600" />
+            )}
             <span className="max-[390px]:hidden">Offers</span>
           </Link>
           <Link

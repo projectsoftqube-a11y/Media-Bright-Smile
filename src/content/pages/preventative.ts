@@ -641,7 +641,6 @@ export const preventativePages: Record<string, DraftPage> = {
     h1: "General Dentistry in Media, PA",
     intro: [
       "A general dentist prevents, diagnoses and treats the everyday problems that affect your teeth and gums. At Media Brite Smile in Media, PA, that work is done by our general dentists: Dr. Zan Chaudhary DMD, Dr. Sanketkumar Suvagiya DMD and Dr. Bhadresh Makani DDS.",
-      "If you are looking for a regular dentist in Media, PA, this is the care you would come back for year after year.",
     ],
     sections: [
       {
@@ -788,14 +787,14 @@ export const preventativePages: Record<string, DraftPage> = {
     title: "Oral Hygiene Advice | Media Brite Smile, Media, PA",
     description:
       "How to brush, floss and clean between your teeth properly: the home routine that decides how your next check-up at Media Brite Smile goes.",
-    h1: "Looking After Your Teeth at Home",
+    h1: "Caring for Your Teeth at Home",
     intro: [
-      'Good oral hygiene comes down to removing plaque every day, at the gumline and between the teeth, where most problems start. This oral hygiene advice from Media Brite Smile in Media, PA, covers the technique most adults get slightly wrong, not just "brush twice a day".',
-      "Plaque is a colorless, sticky film that forms on your teeth constantly. It causes both decay and gum disease, and if it is not removed it hardens into tartar that only a professional cleaning can remove.",
+      "A healthy smile starts with good daily oral hygiene. Proper brushing and flossing help remove plaque, prevent cavities, and maintain healthy gums. At Media Brite Smile in Media, PA, we provide practical guidance to help you care for your smile between dental visits.",
+      "Understanding Plaque\nPlaque is a sticky, colorless film that naturally forms on your teeth. If not removed regularly, it can contribute to tooth decay and gum disease and harden into tartar, which requires professional cleaning to remove.",
     ],
     sections: [
       {
-        heading: "Brushing: The Part Most People Get Wrong",
+        heading: "Proper Brushing Techniques",
         kind: null,
         items: [
           {
@@ -880,11 +879,11 @@ export const preventativePages: Record<string, DraftPage> = {
         items: [
           {
             type: "p",
-            text: "On electric vs manual toothbrush, both work if you use them well. Electric toothbrushes are safe and effective for most people, and many find them easier for reaching the gumline.",
+            text: "Both electric and manual toothbrushes are effective when used with proper technique. Electric toothbrushes may make it easier to clean along the gumline and remove plaque effectively.",
           },
           {
             type: "p",
-            text: "Water flossers rinse the mouth thoroughly but do not remove plaque on their own, so use them alongside brushing and flossing rather than instead of them.",
+            text: "Water flossers can also help remove food particles and plaque between teeth and along the gumline. They are a helpful addition to your daily oral hygiene routine but should not replace regular brushing.",
           },
         ],
       },
@@ -894,7 +893,7 @@ export const preventativePages: Record<string, DraftPage> = {
         items: [
           {
             type: "p",
-            text: "Mouthwash is an extra, not a replacement for brushing and flossing.",
+            text: "Mouthwash can complement your daily oral hygiene routine by freshening breath and, depending on the formula, reducing bacteria or helping prevent cavities. However, it should not replace regular brushing and flossing.",
           },
           {
             type: "p",
@@ -995,27 +994,27 @@ export const preventativePages: Record<string, DraftPage> = {
         items: [
           {
             type: "p",
-            text: "Each visit covers the same ground, and it is more than a polish.",
+            text: "Every check-up and cleaning goes beyond a brighter smile, focusing on your overall oral health and preventive care.",
           },
           {
             type: "p",
-            text: "Examination of your teeth, gums, bite and soft tissues",
+            text: "Comprehensive examination of your teeth, gums, bite, and soft tissues",
           },
           {
             type: "p",
-            text: "Oral cancer screening, done as part of the exam",
+            text: "Routine oral cancer screening to identify potential concerns",
           },
           {
             type: "p",
-            text: "Professional cleaning to remove plaque and hardened tartar that brushing cannot remove",
+            text: "Professional cleaning to remove plaque and tartar buildup",
           },
           {
             type: "p",
-            text: "Digital X-rays, only the ones you are due",
+            text: "Digital X-rays as needed to assess your oral health",
           },
           {
             type: "p",
-            text: "A plain-English summary of anything found, with the urgent items first",
+            text: "Clear explanation of findings and personalized treatment recommendations, prioritizing your most immediate needs",
           },
           {
             type: "p",
@@ -1146,15 +1145,15 @@ export const preventativePages: Record<string, DraftPage> = {
         items: [
           {
             type: "p",
-            text: "Two things happen alongside the cleaning that are easy to overlook.",
+            text: "Early detection is an essential part of preventive dental care.",
           },
           {
             type: "p",
-            text: "Digital X-rays show decay between teeth and bone level around the roots, neither of which is visible in an examination. You only have the ones you are due.",
+            text: "Digital X-rays help identify hidden decay, bone loss, and other concerns not visible during a routine exam. X-rays are taken only as needed.",
           },
           {
             type: "p",
-            text: "Oral cancer screening is part of every check-up here. It takes a minute and it is the reason regular visits matter beyond the teeth themselves.",
+            text: "Oral cancer screening is included in every check-up to help detect early signs of abnormalities and protect your overall oral health.",
           },
           {
             type: "link",
@@ -1204,7 +1203,7 @@ export const preventativePages: Record<string, DraftPage> = {
       },
       {
         q: "Will I need X-rays at the same appointment?",
-        a: "Only the ones you are due. Digital X-rays show decay between teeth and the bone level around the roots, which an examination alone cannot reveal. How often you need them depends on your decay risk and gum health rather than a fixed schedule.",
+        a: "X-rays are taken only when necessary to detect hidden decay and assess bone health that cannot be fully evaluated during a routine exam. The frequency of X-rays depends on your individual oral health, risk of cavities, and gum health rather than a fixed schedule.",
       },
       {
         q: "I have not been in for years. Is the first cleaning worse?",
@@ -1354,7 +1353,6 @@ export const preventativePages: Record<string, DraftPage> = {
     h1: "Deep Teeth Cleaning (Scaling and Root Planing) in Media, PA",
     intro: [
       "Deep teeth cleaning, also known as scaling and root planing, is a specialized treatment that removes plaque, tartar, and bacteria from beneath the gumline in areas that routine cleanings cannot reach. At Media Brite Smile in Media, PA, we recommend this treatment only when a comprehensive examination, including gum pocket measurements and dental X-rays, identifies signs of gum disease. Our team takes the time to review these findings with you, helping you understand your oral health and the purpose of your recommended treatment.",
-      "If you have just been told you need one and wonder whether it is an upsell, this page sets out exactly how that decision is made.",
     ],
     sections: [
       {
@@ -1367,7 +1365,7 @@ export const preventativePages: Record<string, DraftPage> = {
               [""],
               ["What it treats", "Gum disease with tartar and bacteria below the gumline"],
               ["How it is decided", "Pocket depth measurements, X-rays and how far the disease has progressed"],
-              ["Numbing", "Local anesthetic where needed, usually used"],
+              ["Numbing", "When needed, local anesthesia is used to ensure comfort during treatment."],
               ["Visits", "Often split across two or more appointments"],
               ["Afterward", "Periodontal maintenance cleanings to keep it under control"],
             ],
@@ -1424,7 +1422,7 @@ export const preventativePages: Record<string, DraftPage> = {
         items: [
           {
             type: "p",
-            text: "You need a deep cleaning when the measurements show the gum has detached from the tooth, not because a schedule says so.",
+            text: "A deep cleaning is recommended when signs of gum disease, including deeper pockets between the teeth and gums, are shown. Treatment is based on your individual oral health needs rather than a routine schedule.",
           },
           {
             type: "p",
@@ -1458,7 +1456,7 @@ export const preventativePages: Record<string, DraftPage> = {
           },
           {
             type: "p",
-            text: "Numbing. The area being treated is numbed with a local anesthetic.",
+            text: "Numbing. When needed, local anesthesia is used to ensure comfort during treatment.",
           },
           {
             type: "p",
@@ -1640,7 +1638,7 @@ export const preventativePages: Record<string, DraftPage> = {
           },
           {
             type: "p",
-            text: "Bleeding is the one people dismiss. Healthy gums do not bleed when you brush them, any more than healthy skin bleeds when you wash it.",
+            text: "Bleeding gums should not be ignored. Healthy gums typically do not bleed during brushing or flossing, and persistent bleeding may be an early sign of gum disease.",
           },
         ],
       },
@@ -1738,16 +1736,16 @@ export const preventativePages: Record<string, DraftPage> = {
         ],
       },
       {
-        heading: "What Happens If You Leave It",
+        heading: "The Risks of Untreated Gum Disease",
         kind: null,
         items: [
           {
             type: "p",
-            text: "Untreated periodontitis follows a predictable course: deeper pockets, more bone loss, teeth loosening, then teeth lost.",
+            text: "Without treatment, periodontal disease can progress, leading to deeper gum pockets, bone loss, loose teeth, and eventually tooth loss.",
           },
           {
             type: "p",
-            text: "Replacing lost teeth costs considerably more than treating the gums would have. Active gum disease also has to be controlled before implants can be placed, so leaving it narrows the options later.",
+            text: "Early treatment can help preserve your natural teeth and reduce the need for more costly dental procedures. Managing gum disease also helps maintain healthy gums and bone, which are essential for successful dental implant treatment.",
           },
           {
             type: "link",
@@ -2013,24 +2011,29 @@ export const preventativePages: Record<string, DraftPage> = {
         ],
       },
       {
-        heading: "When to Bring Your Child for the First Time",
+        heading: "Your Child's First Dental Visit",
         kind: null,
         items: [
           {
             type: "p",
-            text: "The first regular dental visit should be just after your child's first birthday.",
+            text: "We recommend scheduling your child's first dental visit when their first tooth appears or by their first birthday.",
           },
           {
             type: "p",
-            text: "The first baby teeth usually appear at around six to eight months, starting with the two bottom front teeth. By about two and a half, most children have all 20 baby teeth.",
+            text: "Baby teeth typically begin to emerge between six and eight months, with most children developing all 20 baby teeth by age three.",
           },
           {
             type: "p",
-            text: "An early first visit means any problem is caught while it is small, and your child gets used to the dental chair before anything needs to be done. For parents looking for a dentist for toddlers in Media, PA, that early, unhurried visit is the starting point.",
+            text: "Early dental visits help identify potential concerns, establish healthy oral hygiene habits, and allow your child to become comfortable in the dental environment. At Media Brite Smile, we strive to make every visit a positive and welcoming experience.",
           },
           {
             type: "p",
-            text: "If you are looking for a child dentist in Delaware County, PA, the Areas We Serve page lists the measured drive time from each nearby town.",
+            text: "We proudly welcome families from Media, PA, and surrounding Delaware County communities. Visit our Areas We Serve page for more information.",
+          },
+          {
+            type: "link",
+            text: "Areas we serve",
+            href: "/locations",
           },
         ],
       },
@@ -2113,11 +2116,11 @@ export const preventativePages: Record<string, DraftPage> = {
         items: [
           {
             type: "p",
-            text: "Regular check-ups, fluoride and sealants are the three things that do most to keep children's teeth free of decay.",
+            text: "Regular dental check-ups, fluoride treatments, and dental sealants play an important role in preventing cavities and maintaining your child's oral health.",
           },
           {
             type: "p",
-            text: "Check-ups catch decay early, when it is quick to fix. Topical fluoride strengthens the enamel. Dental sealants are a thin protective coating bonded to the chewing surfaces of the back teeth, where most decay starts in children.",
+            text: "Routine check-ups help detect tooth decay early, while fluoride treatments strengthen tooth enamel and reduce the risk of cavities. Dental sealants provide a thin, protective coating over the chewing surfaces of back teeth, helping prevent decay in hard-to-clean areas.",
           },
           {
             type: "link",
@@ -2176,11 +2179,11 @@ export const preventativePages: Record<string, DraftPage> = {
         items: [
           {
             type: "p",
-            text: "Children at Media Brite Smile are treated by the general dentists, and there is no pediatric specialist on staff.",
+            text: "At Media Brite Smile, our general dentists provide routine and preventive dental care for children.",
           },
           {
             type: "p",
-            text: "That covers routine care for most children. A child who needs specialist pediatric care, or treatment that cannot be done in a general practice, is referred to a specialist. You would be told that at the assessment, so you can plan around it.",
+            text: "If your child requires specialized pediatric dental care beyond the scope of our practice, we will recommend a referral to an appropriate specialist. Our team will discuss these recommendations during your child's examination and guide you through the next steps to ensure they receive the care they need.",
           },
         ],
       },
@@ -2507,7 +2510,7 @@ export const preventativePages: Record<string, DraftPage> = {
           },
           {
             type: "p",
-            text: "Outside those hours, use the guidance below in the meantime and call as soon as the practice opens. This is a dental practice rather than a 24-hour clinic, and saying so is more use to you than pretending otherwise.",
+            text: "If you experience a dental concern outside our regular office hours, please follow the guidance below and contact us as soon as the office reopens. While we are not a 24-hour emergency dental clinic, our team is committed to providing prompt care during regular business hours.",
           },
         ],
       },
@@ -2693,7 +2696,7 @@ export const preventativePages: Record<string, DraftPage> = {
           },
           {
             type: "p",
-            text: "If you have no insurance and you are new to the practice, the New Patient Special is $99 against a regular price of $315. Insurance is billed directly and the claim tracked for you.",
+            text: "For patients without dental insurance, we offer an in-office membership plan that provides 10–15% savings on dental treatments. For patients with insurance, our team will verify your coverage and benefits, submit claims on your behalf, and help you understand any out-of-pocket costs.",
           },
           {
             type: "p",
@@ -2706,8 +2709,8 @@ export const preventativePages: Record<string, DraftPage> = {
           },
           {
             type: "link",
-            text: "Current special offers",
-            href: "/special-offers",
+            text: "Dental savings plan",
+            href: "/about-us/dental-savings-plan",
           },
           {
             type: "link",
@@ -2733,7 +2736,7 @@ export const preventativePages: Record<string, DraftPage> = {
       },
       {
         q: "How much will it cost?",
-        a: "It depends on what the tooth needs, and you will have the figure before treatment starts. If you are uninsured and new to the practice, the $99 New Patient Special applies to the examination rather than the usual $315. Insurance is billed directly, and CareCredit covers larger treatment that follows.",
+        a: "It depends on what the tooth needs, and you will know the cost before treatment starts. For patients without dental insurance, we offer an in-office membership plan that provides 10–15% savings on dental treatments. For patients with insurance, our team will verify your coverage and benefits, submit claims on your behalf, and help you understand any out-of-pocket costs. CareCredit is also available for larger treatment that follows.",
       },
       {
         q: "Can you help if I am terrified of the dentist?",
@@ -2761,7 +2764,7 @@ export const preventativePages: Record<string, DraftPage> = {
     h1: "Digital Dental X-Rays",
     intro: [
       "Digital dental X-rays use a small sensor instead of film, so the image appears on a computer immediately with less radiation than traditional X-rays. At Media Brite Smile in Media, PA, X-rays are taken only when they are needed, following clinical guidelines.",
-      "If you are uneasy about radiation, or wonder whether X-rays are really necessary, this page answers both questions plainly.",
+      "If you have questions about radiation exposure or the need for dental X-rays, we're here to help you understand their safety, purpose, and benefits.",
     ],
     sections: [
       {
@@ -2843,7 +2846,7 @@ export const preventativePages: Record<string, DraftPage> = {
         items: [
           {
             type: "p",
-            text: "Dental X-rays use a very small dose of radiation, and digital X-rays reduce it further compared with film. Mainstream dental bodies consider dental X-rays safe when they are taken only when needed. The dental team limits the area exposed and takes only the images that are clinically justified.",
+            text: "Dental X-rays use very low levels of radiation, with digital technology typically reducing exposure even further compared to traditional film X-rays. Your safety is our priority, which is why we take X-rays only when clinically necessary and use techniques that minimize radiation exposure.",
           },
           {
             type: "p",
@@ -2899,7 +2902,7 @@ export const preventativePages: Record<string, DraftPage> = {
     h1: "Digital Scanning Instead of Impression Putty",
     intro: [
       "An intraoral scanner is a small handheld wand that takes a 3D digital image of your teeth and gums, replacing the trays of impression putty many people dread. At Media Brite Smile in Media, PA, digital dental impressions are taken with an iTero scanner.",
-      "If you have gagged on putty before, this is the part that changes.",
+      "Digital impressions eliminate the need for uncomfortable traditional dental molds.",
     ],
     sections: [
       {
@@ -2931,10 +2934,6 @@ export const preventativePages: Record<string, DraftPage> = {
               ["Sending it to the lab", "Physical impression, mailed", "Digital file"],
             ],
           },
-          {
-            type: "p",
-            text: "For no-putty dental impressions in Media, PA, this is how the practice works.",
-          },
         ],
       },
       {
@@ -2943,7 +2942,7 @@ export const preventativePages: Record<string, DraftPage> = {
         items: [
           {
             type: "p",
-            text: "Invisalign. The scan is used to plan your aligners, and the Invisalign Outcome Simulator can show a preview of how your teeth may move.",
+            text: "Digital scanning is used to plan Invisalign® treatment and preview potential results, while also supporting a variety of other dental procedures with greater precision and comfort.",
           },
           {
             type: "p",
@@ -3039,7 +3038,7 @@ export const preventativePages: Record<string, DraftPage> = {
           },
           {
             type: "p",
-            text: "It involves no needles or instruments that cut, and most people find it no more uncomfortable than the rest of the exam.",
+            text: "The procedure is non-invasive, requires no needles or incisions, and is generally well tolerated by patients.",
           },
         ],
       },
@@ -3049,7 +3048,7 @@ export const preventativePages: Record<string, DraftPage> = {
         items: [
           {
             type: "p",
-            text: "Early changes in the mouth often cause no symptoms at all, so they are easy to miss at home. A dentist looks at the inside of your mouth more closely and more often than almost anyone else, which makes the check-up a sensible place for this.",
+            text: "Early changes in the mouth often develop without noticeable symptoms. Including oral cancer screening in your routine dental check-up allows your dentist to identify potential concerns early, supporting timely evaluation and protecting your overall oral health.",
           },
           {
             type: "p",
@@ -3068,12 +3067,12 @@ export const preventativePages: Record<string, DraftPage> = {
         ],
       },
       {
-        heading: "Signs Worth Getting Checked",
+        heading: "Signs and Symptoms to Watch For",
         kind: null,
         items: [
           {
             type: "p",
-            text: "Most of these turn out to be something minor, but any of them is worth having looked at if it lasts more than two weeks:",
+            text: "While many changes in the mouth are harmless, any unusual symptoms that persist for more than two weeks should be evaluated by your dentist.",
           },
           {
             type: "p",
@@ -3170,8 +3169,8 @@ export const preventativePages: Record<string, DraftPage> = {
       },
     ],
     cta: {
-      title: "Have a Change in Your Mouth Checked",
-      text: "If something has not healed, call and ask for it to be looked at.",
+      title: "Take a Proactive Approach to Your Oral Health",
+      text: "If you notice an unusual change or a sore that has not healed, schedule an appointment with our team for an evaluation. Early detection can make a meaningful difference.",
     },
   },
   "/tmj-tmd-treatment-media-pa": {

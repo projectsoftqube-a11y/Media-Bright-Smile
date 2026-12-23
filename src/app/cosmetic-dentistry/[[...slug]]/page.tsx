@@ -61,7 +61,7 @@ export default async function CosmeticPage({ params }: PageProps<"/cosmetic-dent
                 },
                 {
                   title: "Teeth Whitening",
-                  text: "Take-home whitening kits with lifetime refills.",
+                  text: "Professional whitening with a $249 take-home kit included.",
                   href: `${BASE}/teeth-whitening`,
                   image: T.smileLips,
                   tag: "$100 off",

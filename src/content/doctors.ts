@@ -49,10 +49,10 @@ const profiles: DoctorProfile[] = [
     },
     lead: "Dr. Zan is a general and cosmetic dentist at Media Brite Smile. He is Invisalign certified and an active member of the American Dental Association.",
     bio: [
-      "Dr. Zan was born and raised in West Chester, PA and has been committed to providing comprehensive care to patients of all ages. Dr. Zan completed his Bachelor of Science at West Chester University, and received his Doctorate of Dental Medicine from Nova Southeastern University College of Dental Medicine in Fort Lauderdale, Florida.",
-      "While attending Nova Southeastern University, Dr. Zan worked with rural and underserved populations as part of the Remote Area Medical missions group and the Ryan White Foundation. Alongside his own dental training, Dr. Zan mentored master’s students seeking to pursue dentistry, and also enjoyed teaching human anatomy on cadavers to medical, nursing and fellow dental students, and other postgraduate professionals.",
-      "Since returning home to Pennsylvania, Dr. Zan has completed numerous continuing education courses, is [Invisalign®](/cosmetic-dentistry/invisalign) certified, and is an active member of the American Dental Association (ADA). Dr. Zan enjoys smile design and providing cosmetic transformations as much as routine, comprehensive, and preventative care.",
-      "In his free time, Dr. Zan spends a lot of time with his parents, reading fiction novels, and traveling. Half of his family lives in Dallas, TX, and he also enjoys visiting South Florida.",
+      "Born and raised in West Chester, PA, Dr. Zan is committed to providing comprehensive, personalized dental care to patients of all ages. He earned his Bachelor of Science from West Chester University before receiving his Doctorate of Dental Medicine from Nova Southeastern University College of Dental Medicine in Fort Lauderdale, Florida.",
+      "While attending Nova Southeastern University, Dr. Zan served rural and underserved communities through the Remote Area Medical missions group and the Ryan White Foundation. In addition to his dental training, he mentored master’s students aspiring to pursue careers in dentistry and developed a passion for teaching human anatomy through cadaver-based instruction to medical, nursing, and dental students, as well as other postgraduate professionals.",
+      "Since returning home to Pennsylvania, Dr. Zan has continued to expand his knowledge and expertise through numerous continuing education courses. He is [Invisalign®](/cosmetic-dentistry/invisalign) certified and an active member of the American Dental Association (ADA). With a particular interest in smile design and cosmetic dentistry, Dr. Zan enjoys helping patients achieve confident, healthy smiles while remaining equally dedicated to providing routine, comprehensive, and preventive dental care.",
+      "Outside of dentistry, Dr. Zan enjoys spending quality time with his parents, reading fiction novels, and traveling. With half of his family residing in Dallas, TX, he enjoys visiting Texas as well as returning to South Florida.",
     ],
     bookLabel: "Book With Dr. Zan",
     statement:
@@ -153,9 +153,9 @@ const profiles: DoctorProfile[] = [
     },
     lead: "Dr. Suvagiya is a restorative dentist at Media Brite Smile. He holds a fellowship in orofacial pain from Rutgers University and treats TMD, jaw muscle pain and headaches alongside general restorative work.",
     bio: [
-      "Dr. Sanketkumar Suvagiya was born and raised in India, where he began his journey in dentistry at AMC Dental College. Driven by a passion for advancing his skills and providing high-quality care, he moved to the United States to pursue further education. He earned his Doctor of Dental Medicine (DMD) degree from Nova Southeastern University, graduating with the highest honors and receiving recognition from Omicron Kappa Upsilon (OKU), the national dental honor society. He also has a fellowship in orofacial pain from Rutgers University, where he learned how to manage patients with [TMD](/tmj-tmd-treatment-media-pa), muscle pain and headaches.",
-      "Dr. Suvagiya is committed to delivering compassionate, patient-centered care. He has been actively involved in community dental outreach and takes pride in helping patients achieve healthier, more confident smiles while alleviating pain and discomfort. His clinical interests include restorative dentistry, crowns and bridges, veneers, root canal therapy, and extractions.",
-      "Outside the office, Dr. Suvagiya enjoys staying active by working out, playing pickleball, and exploring a variety of cuisines.",
+      "Dr. Sanketkumar Suvagiya was born and raised in India, where he began his journey in dentistry at AMC Dental College. Driven by his passion for advancing his clinical skills and providing high-quality patient care, he moved to the United States to further his education. He earned his Doctor of Dental Medicine (DMD) degree from Nova Southeastern University, graduating with the highest honors and receiving recognition from Omicron Kappa Upsilon (OKU), the national dental honor society. He further expanded his expertise by completing a fellowship in orofacial pain at Rutgers University, where he gained specialized training in managing temporomandibular disorders ([TMD](/tmj-tmd-treatment-media-pa)), muscle pain, and headaches.",
+      "Dr. Suvagiya is dedicated to providing compassionate, personalized care that prioritizes both the oral health and overall comfort of his patients. His involvement in community dental outreach reflects his commitment to serving others and making a meaningful difference through dentistry. With clinical interests in restorative and cosmetic dentistry, including crowns, bridges, and veneers, as well as root canal therapy and extractions, Dr. Suvagiya takes pride in helping patients achieve healthier, more confident smiles while improving their comfort and quality of life.",
+      "Outside of dentistry, Dr. Suvagiya enjoys maintaining an active lifestyle, whether through working out or playing pickleball. He also enjoys exploring different cuisines and trying new foods.",
     ],
     bookLabel: "Book With Dr. Suvagiya",
     statement:
@@ -211,19 +211,16 @@ const profiles: DoctorProfile[] = [
       { label: "Tooth extractions", href: "/restorative-dentistry/tooth-extractions" },
       { label: "TMJ and jaw pain", href: "/tmj-tmd-treatment-media-pa" },
     ],
-    extras: [
-      { title: "Orofacial pain care", items: ["TMD", "Jaw muscle pain", "Headaches"] },
-      { title: "Giving back", items: ["Community dental outreach"] },
-    ],
+    extras: [{ title: "Orofacial pain care", items: ["TMD", "Jaw muscle pain", "Headaches"] }],
     personal: ["Working out", "Playing pickleball", "Exploring different cuisines"],
     faqs: [
       {
         q: "What is an orofacial pain fellowship?",
-        a: "It is advanced dental training in jaw, face and mouth pain. That covers TMD, chewing muscle pain, and headaches that start in the teeth or jaw. Dr. Suvagiya completed his fellowship at Rutgers University. It is a fellowship, not specialist registration.",
+        a: "An orofacial pain fellowship provides advanced dental training focused on the evaluation and management of pain affecting the jaw, face, and mouth. This includes temporomandibular disorders (TMD), chewing muscle pain, and headaches associated with the teeth or jaw. While this additional training enhances his ability to provide comprehensive patient care, it does not constitute formal specialist certification.",
       },
       {
         q: "Can Dr. Suvagiya help with my jaw pain or headaches?",
-        a: "Often, yes. Jaw joint problems, clenching and an uneven bite can all cause pain that shows up as headaches or earache. The assessment works out which structures are involved. Where the cause is neurological or ENT, you are referred to the appropriate specialist.",
+        a: "Yes, jaw joint disorders and teeth clenching can contribute to jaw pain, headaches, and ear aches. Dr. Suvagiya can evaluate your symptoms, identify potential causes, and recommend appropriate treatment. If your condition requires specialized neurological or ENT care, he will refer you to the appropriate specialist.",
       },
       {
         q: "Where did Dr. Suvagiya train?",
@@ -342,7 +339,7 @@ const profiles: DoctorProfile[] = [
       },
       {
         q: "Is the implant consultation free?",
-        a: "Yes. You get the assessment and a written plan with costs. There is $500 off implant, abutment and crown at the moment, against a regular price starting at $3,999. You decide afterward. Nothing is booked unless you ask.",
+        a: "Yes! Your complimentary implant consultation includes an assessment and a personalized treatment plan with a detailed cost breakdown. We are currently offering $500 off the implant, abutment, and crown, with regular pricing starting at $3,999. There is no obligation to proceed, allowing you to make an informed decision at your own pace.",
       },
     ],
     cta: {

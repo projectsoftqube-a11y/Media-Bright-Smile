@@ -13,7 +13,7 @@ export const cosmeticPages: Record<string, DraftPage> = {
       "Whitening, Invisalign, veneers and bonding in Media, PA, matched to what bothers you about your smile. Prices published, with $1,000 off Invisalign.",
     h1: "Cosmetic Dentist in Media, PA",
     intro: [
-      "If you are unhappy with how your teeth look, a cosmetic dentist in Media, PA, should start with what bothers you, not with a menu of treatments. At Media Brite Smile, the first step is working out whether the issue is color, position or shape, because each one has a different fix and a different cost.",
+      "At Media Brite Smile, we believe everyone deserves a smile they feel confident about. Our approach to cosmetic dentistry begins with understanding your concerns and aesthetic goals. Whether you want to improve the color, alignment, or shape of your teeth, we offer personalized treatment options tailored to your needs, preferences, and budget.",
     ],
     sections: [
       {
@@ -48,10 +48,6 @@ export const cosmeticPages: Record<string, DraftPage> = {
               ["Several front teeth worn, misshapen or deeply stained", "Porcelain veneers", "Veneers"],
               ["A back tooth with a large old filling or damage", "Inlay or onlay", "Inlays and onlays"],
             ],
-          },
-          {
-            type: "p",
-            text: "Many people need only one of these. If two would help, the cheaper or less invasive one is usually done first so you can judge whether the second is still worth it.",
           },
         ],
       },
@@ -99,7 +95,7 @@ export const cosmeticPages: Record<string, DraftPage> = {
           },
           {
             type: "p",
-            text: "Nothing is booked until you have agreed to it. If the answer is that whitening alone will do, that is what you will be told.",
+            text: "We recommend treatments based on your individual needs and smile goals, allowing you to move forward with confidence and without pressure.",
           },
           {
             type: "p",
@@ -129,7 +125,7 @@ export const cosmeticPages: Record<string, DraftPage> = {
             type: "table",
             rows: [
               ["Treatment", "Regular price", "Current offer", "Included"],
-              ["Teeth whitening", "$550", "$100 off", "A $249 take-home kit with lifetime refills"],
+              ["Teeth whitening", "$550", "$100 off", "A $249 take-home whitening kit"],
               [
                 "Invisalign",
                 "$5,800",
@@ -442,10 +438,10 @@ export const cosmeticPages: Record<string, DraftPage> = {
     url: "/cosmetic-dentistry/teeth-whitening",
     title: "Teeth Whitening in Media, PA | Media Brite Smile",
     description:
-      "Professional teeth whitening in Media, PA, with a $249 take-home kit and lifetime refills, now $100 off the regular $550. See what it can and cannot fix.",
+      "Professional teeth whitening in Media, PA, now $450 ($100 off the regular $550), with a $249 take-home kit included. See what it can and cannot fix.",
     h1: "Teeth Whitening in Media, PA",
     intro: [
-      "Teeth whitening at Media Brite Smile in Media, PA, lightens the natural color of your teeth under a dentist's supervision, with a take-home kit you keep using afterward. It is currently $100 off the regular $550, and the kit included is worth $249, with lifetime refills.",
+      "Brighten your smile with professional teeth whitening at Media Brite Smile in Media, PA. We are currently offering $100 off our regular price of $550, bringing your total to just $450. This price also includes a take-home whitening kit valued at $249.",
     ],
     sections: [
       {
@@ -458,7 +454,7 @@ export const cosmeticPages: Record<string, DraftPage> = {
               [""],
               ["Regular price", "$550"],
               ["Current offer", "$100 off"],
-              ["Included", "A $249 take-home whitening kit with lifetime refills"],
+              ["Included", "A $249 take-home whitening kit"],
               ["What it lightens", "Natural teeth only, not crowns, veneers, fillings or bonding"],
               ["Before you start", "A check that teeth and gums are healthy enough to whiten"],
             ],
@@ -466,38 +462,30 @@ export const cosmeticPages: Record<string, DraftPage> = {
         ],
       },
       {
-        heading: "What Professional Whitening Can Realistically Achieve",
+        heading: "What to Expect from Professional Teeth Whitening",
         kind: null,
         items: [
           {
             type: "p",
-            text: "Whitening lightens the natural color of teeth, and how far it goes depends on your starting shade and the kind of staining you have.",
+            text: "Professional teeth whitening enhances the natural color of your teeth, with results varying depending on your starting shade and the type of discoloration.",
           },
           {
             type: "p",
-            text: "That is why no honest practice can promise a set number of shades. Yellowish staining from coffee, tea or age usually responds well. Grayer, deeper discoloration tends to respond less, and that is worth knowing before you spend anything.",
+            text: "Stains caused by coffee, tea, and natural aging typically respond well to whitening, while deeper or gray-toned discoloration may require alternative cosmetic treatments.",
           },
           {
             type: "p",
-            text: "You will be told at the appointment what is realistic for your teeth, including whether whitening alone will get you the result you want.",
+            text: "During your consultation, we will evaluate your teeth, discuss your desired results, and recommend the most suitable treatment to help you achieve a brighter, more confident smile.",
           },
         ],
       },
       {
-        heading: "Take-Home Kits: How They Work",
+        heading: "How Take-Home Whitening Kits Work",
         kind: null,
         items: [
           {
             type: "p",
-            text: "The kit is used at home on the schedule the dentist gives you, which lets you set the pace and stop if your teeth feel sensitive.",
-          },
-          {
-            type: "p",
-            text: "Because the kit comes with lifetime refills, you can touch up the color later rather than paying for whitening again. Ask about the refill terms when you start, so you know how they work.",
-          },
-          {
-            type: "p",
-            text: '[Image] The practice\'s take-home whitening kit (alt: "Take-home teeth whitening kit provided by Media Brite Smile in Media, PA")',
+            text: "Our take-home whitening kits allow you to brighten your smile from the comfort of your home, following a personalized whitening schedule recommended by your dentist. You can pause treatment if you experience sensitivity.",
           },
         ],
       },
@@ -507,7 +495,7 @@ export const cosmeticPages: Record<string, DraftPage> = {
         items: [
           {
             type: "p",
-            text: "The main difference is the dentist's check before you start and the support while you whiten.",
+            text: "The main difference is the dentist's guidance before you start and their support while continuing treatment.",
           },
           {
             type: "table",
@@ -517,7 +505,6 @@ export const cosmeticPages: Record<string, DraftPage> = {
               ["Stains that will not respond identified beforehand", "Yes", "No"],
               ["Advice if teeth become sensitive", "Yes", "Package instructions only"],
               ["Fillings and crowns at the front flagged", "Yes", "No"],
-              ["Touch-ups afterward", "Lifetime kit refills included", "Buy a new pack"],
             ],
           },
           {
@@ -548,7 +535,7 @@ export const cosmeticPages: Record<string, DraftPage> = {
           },
           {
             type: "p",
-            text: "Where whitening will not get there, dental bonding or porcelain veneers change color by covering the tooth instead. The smile gallery shows what each one looks like in practice.",
+            text: "If teeth whitening alone cannot achieve your desired results, dental bonding or porcelain veneers may offer an effective alternative. Explore our smile gallery to see real patient transformations and discover what these treatments can achieve.",
           },
         ],
       },
@@ -562,7 +549,7 @@ export const cosmeticPages: Record<string, DraftPage> = {
           },
           {
             type: "p",
-            text: "A professional cleaning also removes surface staining on its own, and some people find that is most of what they wanted. If you are due a check-up, it makes sense to book the two together.",
+            text: "A professional cleaning helps remove surface stains and restore the natural brightness of your smile. If you are due for a routine check-up, we recommend scheduling it before your whitening treatment for optimal results.",
           },
           {
             type: "link",
@@ -595,7 +582,7 @@ export const cosmeticPages: Record<string, DraftPage> = {
           },
           {
             type: "p",
-            text: "Coffee, tea, red wine and tobacco bring staining back fastest. The lifetime refills mean you can touch up at home when the color starts to fade, rather than starting again from the beginning.",
+            text: "Coffee, tea, red wine and tobacco bring staining back fastest. Cutting back on them and keeping up with regular cleanings helps your results last longer.",
           },
         ],
       },
@@ -613,7 +600,7 @@ export const cosmeticPages: Record<string, DraftPage> = {
               [""],
               ["Regular price", "$550"],
               ["Current offer", "$100 off"],
-              ["Included", "$249 take-home kit with lifetime refills"],
+              ["Included", "$249 take-home whitening kit"],
             ],
           },
           {
@@ -650,7 +637,7 @@ export const cosmeticPages: Record<string, DraftPage> = {
       },
       {
         q: "How long does whitening last?",
-        a: "It depends mostly on what you eat, drink and smoke afterward. Coffee, tea, red wine and tobacco bring staining back fastest. The take-home kit comes with lifetime refills, so you can touch up the color at home when it starts to fade instead of paying for whitening again.",
+        a: "It depends mostly on what you eat, drink and smoke afterward. Coffee, tea, red wine and tobacco bring staining back fastest. Cutting back on them and keeping up with regular cleanings helps your results last longer.",
       },
       {
         q: "Does whitening damage enamel?",
@@ -942,15 +929,15 @@ export const cosmeticPages: Record<string, DraftPage> = {
           },
           {
             type: "p",
-            text: "Instead of a filling: when the cavity or old filling is so large that a filling would leave the tooth weak and likely to crack.",
+            text: "Instead of a Filling: An onlay may be recommended when a cavity or existing filling is too large for a regular filling to provide enough strength and protection.",
           },
           {
             type: "p",
-            text: "Instead of a crown: when the damage is not extensive enough to justify trimming the whole tooth down. An onlay keeps the healthy tooth that a crown would remove.",
+            text: "Instead of a Crown: An onlay can repair a damaged tooth while preserving more of its healthy, natural structure than a full crown.",
           },
           {
             type: "p",
-            text: "When an onlay is the wrong choice: when the tooth is badly broken down, cracked through, or has had a root canal. Those teeth usually need the full protection of a crown, and the dentist will tell you so.",
+            text: "When a Crown May Be Needed: If a tooth is severely damaged, cracked, or has undergone root canal treatment, a crown may be recommended to provide greater strength and protection.",
           },
           {
             type: "link",

@@ -281,7 +281,7 @@ export default function OfficeTourPage() {
         eyebrow="Treatment rooms"
         title={
           <>
-            Where you see your <span className="text-brand-600">X-rays on screen</span>
+            Designed for your <span className="text-brand-600">comfort and care</span>
           </>
         }
         media={
@@ -292,8 +292,10 @@ export default function OfficeTourPage() {
         }
       >
         <p>
-          This is where your check-up and treatment happen, and where the dentist can show you your X-rays and scans on
-          screen. Surfaces are disinfected and fresh materials are set out between every patient.
+          Our treatment rooms are designed to provide a comfortable, clean, and welcoming environment for your dental
+          care. With on-screen X-rays and digital scans, your dentist can walk you through your oral health and
+          treatment options, helping you make informed decisions. Each room is thoroughly disinfected and prepared with
+          fresh materials between patients.
         </p>
         <Link
           href="/patient-information/care-and-comfort/infection-control"

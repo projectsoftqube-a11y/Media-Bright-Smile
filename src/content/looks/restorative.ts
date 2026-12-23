@@ -200,7 +200,7 @@ export const looks: Record<string, Look> = {
   [`${BASE}/root-canal`]: {
     name: "Root Canal",
     eyebrow: "Root canal treatment",
-    hero: T.toothache,
+    hero: T.consultXray3,
     images: [
       T.xray7,
       T.patientCalm,
@@ -211,7 +211,7 @@ export const looks: Record<string, Look> = {
       T.seniorConsult3,
       T.comfort6,
       T.piggyBank7,
-      T.softFoodYogurt,
+      T.brushing6,
     ],
     dark: 2,
     ...ctaOf(T.smile7),

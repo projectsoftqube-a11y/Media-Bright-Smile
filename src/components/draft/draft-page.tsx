@@ -33,6 +33,8 @@ export type DraftLook = {
   primary?: { label: string; href: string };
   /** extra sections rendered after the section with this index (e.g. a treatment card grid) */
   extras?: Record<number, ReactNode>;
+  /** hide the Google rating card on the hero photo */
+  noRating?: boolean;
 };
 
 const COST = /cost|price|spreading|ways to pay|how to spread/i;
@@ -106,7 +108,6 @@ function Accent({ text, accent }: { text: string; accent?: string }) {
 /** Renders an approved content draft as a full page. */
 export function DraftPageView({ page, look, hero }: { page: DraftPage; look: DraftLook; hero?: ReactNode }) {
   const [lead, ...more] = page.intro;
-  const named = page.sections.filter((s) => s.heading);
   const glance = glanceFacts(page);
   const { tones, numbers } = layoutSections(page, look.dark, glance?.index);
 
@@ -129,7 +130,9 @@ export function DraftPageView({ page, look, hero }: { page: DraftPage; look: Dra
         primary={look.primary}
         aside={
           hero ?? (
-            <div className={cn("relative sm:pb-12", !glance && "pb-10")}>
+            <div
+              className={cn("relative", (glance || !look.noRating) && "sm:pb-12", !glance && !look.noRating && "pb-10")}
+            >
               <ImageReveal className="aspect-4/3 rounded-4xl shadow-lift sm:rounded-5xl" immediate delay={0.2}>
                 <Image
                   data-reveal-media
@@ -157,36 +160,26 @@ export function DraftPageView({ page, look, hero }: { page: DraftPage; look: Dra
                     </div>
                   ))}
                 </dl>
-              ) : (
+              ) : look.noRating ? null : (
                 <RatingCard className="absolute bottom-0 left-4 w-56 sm:left-6 lg:-left-8" />
               )}
             </div>
           )
         }
       >
-        {more.map((p) => (
-          <p
-            key={p.slice(0, 24)}
-            className="mt-5 max-w-2xl rounded-2xl bg-white/70 px-4 py-3 text-[0.9375rem] leading-relaxed ring-1 ring-line"
-          >
-            {p}
-          </p>
-        ))}
-        {named.length >= 4 && (
-          <nav aria-label="On this page" className="mt-8 flex flex-wrap gap-2">
-            {page.sections.map((s, i) =>
-              s.heading ? (
-                <a
-                  key={s.heading}
-                  href={`#s-${i + 1}`}
-                  className="inline-flex min-h-10 items-center rounded-full bg-white px-3.5 text-sm font-medium text-ink ring-1 ring-line transition-colors hover:text-brand-700 hover:ring-brand-400"
-                >
-                  {s.heading}
-                </a>
-              ) : null,
-            )}
-          </nav>
-        )}
+        {more.map((p) => {
+          /* "Title\ntext" gives the box a short bold title line */
+          const [title, text] = p.includes("\n") ? p.split("\n", 2) : [null, p];
+          return (
+            <p
+              key={p.slice(0, 24)}
+              className="mt-5 max-w-2xl rounded-2xl bg-white/70 px-4 py-3 text-[0.9375rem] leading-relaxed ring-1 ring-line"
+            >
+              {title && <strong className="mb-1 block text-base font-semibold text-ink">{title}</strong>}
+              {text}
+            </p>
+          );
+        })}
       </PageHero>
 
       {page.sections.map((s, i) => {

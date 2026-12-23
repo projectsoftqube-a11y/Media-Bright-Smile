@@ -300,7 +300,7 @@ export default function PatientReviewsPage() {
       <CtaBand
         title={
           <>
-            See what {site.rating.count} patients <span className="text-glow">thought</span>
+            See what patients <span className="text-glow">thought</span>
           </>
         }
         text="Then book a first visit and judge for yourself."

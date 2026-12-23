@@ -2,12 +2,8 @@ import { Hero } from "@/components/sections/hero";
 import { AtAGlance } from "@/components/sections/at-a-glance";
 import { Services } from "@/components/sections/services";
 import { Signature } from "@/components/sections/signature";
-import { Wellness } from "@/components/sections/wellness";
 import { Technology } from "@/components/sections/technology";
-import { Doctors } from "@/components/sections/doctors";
-import { Comfort } from "@/components/sections/comfort";
 import { Offers } from "@/components/sections/offers";
-import { Reviews } from "@/components/sections/reviews";
 import { Faq } from "@/components/sections/faq";
 import { Visit } from "@/components/sections/visit";
 import { Suspense } from "react";
@@ -113,13 +109,11 @@ export default function HomePage() {
           is identical); the boundaries let React hydrate the page section by section, in separate
           short tasks with the browser free in between, instead of one long block of main-thread work
           (Total Blocking Time). */}
-      {[AtAGlance, Services, Signature, Wellness, Technology, Doctors, Comfort, Offers, Reviews, Faq, Visit].map(
-        (Section, i) => (
-          <Suspense key={i}>
-            <Section />
-          </Suspense>
-        ),
-      )}
+      {[AtAGlance, Services, Signature, Technology, Offers, Faq, Visit].map((Section, i) => (
+        <Suspense key={i}>
+          <Section />
+        </Suspense>
+      ))}
     </>
   );
 }
